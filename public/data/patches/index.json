@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/",
- "lastCheckedAt": "2026-12-08T00:17:14.417Z",
- "lastChangedAt": "2026-12-04T00:17:14.440Z",
+ "lastCheckedAt": "2026-12-08T19:42:23.325Z",
+ "lastChangedAt": "2026-12-08T19:42:21.335Z",
  "seasons": [
   {
    "year": 2026,
@@ -28,9 +28,60 @@
    "year": 2026,
    "number": 5,
    "start": "2026-10-06"
+  },
+  {
+   "year": 2026,
+   "number": 6,
+   "start": "2026-12-08"
   }
  ],
  "patches": [
+  {
+   "id": "2026-12-08",
+   "title": "Overwatch Retail Patch Notes – December 8, 2026",
+   "date": "2026-12-08",
+   "type": "season",
+   "season": {
+    "id": "2026-s6",
+    "label": "Season 6",
+    "year": 2026,
+    "number": 6
+   },
+   "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-08",
+   "forumUrl": null,
+   "contentHash": "f5ceed5ac86cc637",
+   "reviewedAt": "2026-12-08",
+   "counts": {
+    "heroesBuffed": 0,
+    "heroesNerfed": 40,
+    "heroesMixed": 14,
+    "heroesNeutral": 0,
+    "heroesNeedsReview": 0,
+    "buffs": 30,
+    "nerfs": 333,
+    "neutral": 0,
+    "qol": 0,
+    "needsReview": 0,
+    "sixVsSix": 290,
+    "gameplayChanges": 363,
+    "stadiumHeroes": 4,
+    "stadiumChanges": 8,
+    "limitedHeroes": 0,
+    "limitedChanges": 0,
+    "bugFixes": 4
+   },
+   "firstImportedAt": "2026-12-08T19:36:02.489Z",
+   "lastVerifiedAt": "2026-12-08T19:42:23.325Z",
+   "revisions": [
+    {
+     "detectedAt": "2026-12-08T19:42:21.335Z",
+     "previousHash": "d8e118ad9ab2d3c2",
+     "added": 291,
+     "removed": 291,
+     "changed": 0
+    }
+   ]
+  },
   {
    "id": "2026-12-03",
    "title": "Overwatch Retail Patch Notes – December 3, 2026",
@@ -66,7 +117,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-12-04T00:17:14.440Z",
-   "lastVerifiedAt": "2026-12-08T00:17:14.417Z",
+   "lastVerifiedAt": "2026-12-08T19:42:23.325Z",
    "revisions": []
   },
   {
@@ -104,7 +155,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-16T22:01:45.879Z",
-   "lastVerifiedAt": "2026-12-08T00:17:14.417Z",
+   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
    "revisions": []
   },
   {
@@ -142,7 +193,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-06T00:17:13.799Z",
-   "lastVerifiedAt": "2026-12-08T00:17:14.417Z",
+   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
    "revisions": []
   },
   {
@@ -180,7 +231,7 @@
     "bugFixes": 12
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-12-08T00:17:14.417Z",
+   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
    "revisions": []
   },
   {

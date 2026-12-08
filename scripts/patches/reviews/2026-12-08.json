@@ -1,0 +1,322 @@
+{
+  "patchId": "2026-12-08",
+  "reviewedAt": "2026-12-08",
+  "forumUrl": null,
+  "heroes": {},
+  "changes": {
+    "2026-12-08/standard/mauga/base/1": {
+      "sourceHash": "5af5ec44d4fa5b4a",
+      "direction": "buff",
+      "stat": "Base health",
+      "previous": 425,
+      "next": 450,
+      "note": "575 to 600 in Role Queue",
+      "categories": [
+        "health"
+      ]
+    },
+    "2026-12-08/standard/mauga/incendiary-chaingun/0": {
+      "sourceHash": "618097e3256e3e22",
+      "direction": "nerf",
+      "categories": [
+        "damage"
+      ]
+    },
+    "2026-12-08/standard/reinhardt/rocket-hammer/0": {
+      "sourceHash": "33dc35a66a0e23a4",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/roadhog/trash-compactor/0": {
+      "sourceHash": "9e2433fa2c9131ad",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/roadhog/trash-compactor/1": {
+      "sourceHash": "d940bd26994e0cb8",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/sigma/hyperspheres/0": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/wrecking-ball/adaptive-barrier/0": {
+      "sourceHash": "a47c140324cec193",
+      "direction": "nerf",
+      "note": "Major perk removed"
+    },
+    "2026-12-08/standard/wrecking-ball/pack-rat/0": {
+      "sourceHash": "92981428dd3b53d8",
+      "direction": "buff",
+      "note": "Returns as a minor perk"
+    },
+    "2026-12-08/standard/wrecking-ball/pack-rat/1": {
+      "sourceHash": "38e3f96a2eecee13",
+      "direction": "buff",
+      "note": "Health packs heal for an extra 100 health",
+      "categories": [
+        "healing"
+      ]
+    },
+    "2026-12-08/standard/anran/vermillion-ascent/0": {
+      "sourceHash": "d143be9987948015",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/ashe/coach-gun/0": {
+      "sourceHash": "9850bb690fde587b",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/emre/override-protocol/0": {
+      "sourceHash": "2ca1515c1ba87289",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/freja/take-aim/0": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/junkrat/frag-launcher/0": {
+      "sourceHash": "3d71ab2618413e21",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/junkrat/frag-launcher/1": {
+      "sourceHash": "10c2ee6eccf55cf8",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/reaper/trigger-finger/0": {
+      "sourceHash": "87ccf0e3545e7586",
+      "direction": "nerf",
+      "note": "No longer resets Dire Triggers' cooldown on reload",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/standard/shion/joyride/0": {
+      "sourceHash": "0ce819511cc466b9",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/shion/joyride/1": {
+      "sourceHash": "110a0a6ebe13c81b",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/sojourn/dual-thrusters/0": {
+      "sourceHash": "bca5dc036aa51374",
+      "direction": "nerf",
+      "note": "Now also adds 2 seconds to Power Slide's cooldown",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/standard/venture/deep-burrow/0": {
+      "sourceHash": "44862dd43ac23de9",
+      "direction": "nerf",
+      "categories": [
+        "mobility"
+      ]
+    },
+    "2026-12-08/standard/venture/smart-excavator/0": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/venture/burrow/0": {
+      "sourceHash": "0d0548012f3bc2ff",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/ana/headhunter/0": {
+      "sourceHash": "fafa41883ffd0a29",
+      "direction": "nerf",
+      "note": "Critical hits now need a scoped shot",
+      "categories": [
+        "damage"
+      ]
+    },
+    "2026-12-08/standard/doctrine/transfusion/1": {
+      "sourceHash": "70cda0e474c5b1e9",
+      "direction": "nerf",
+      "note": "No longer lowers cooldowns from healing done",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/standard/doctrine/deliverance/2": {
+      "sourceHash": "d212765a94c5a0d0",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/juno/pulsar-torpedoes/0": {
+      "sourceHash": "cae0e3d27f40bbce",
+      "direction": "nerf"
+    },
+    "2026-12-08/standard/wuyang/xuanwu-staff/0": {
+      "sourceHash": "d72b28aa71188a79",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/mauga/incendiary-chaingun/1": {
+      "sourceHash": "19b4d7591a0d7872",
+      "direction": "nerf",
+      "categories": [
+        "damage"
+      ]
+    },
+    "2026-12-08/6v6/orisa/fortify/0": {
+      "sourceHash": "43a5cdabaace005c",
+      "direction": "nerf",
+      "note": "No longer grants overhealth when activated",
+      "categories": [
+        "health"
+      ]
+    },
+    "2026-12-08/6v6/reinhardt/rocket-hammer/1": {
+      "sourceHash": "33dc35a66a0e23a4",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/roadhog/trash-compactor/3": {
+      "sourceHash": "9e2433fa2c9131ad",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/roadhog/trash-compactor/4": {
+      "sourceHash": "d940bd26994e0cb8",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/sigma/hyperspheres/1": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/winston/chain-lightning/0": {
+      "sourceHash": "ef8e55cd7c3fffec",
+      "direction": "nerf",
+      "stat": "Damage scaling per bounce",
+      "note": "From 80%/60% to 75%/50%",
+      "categories": [
+        "damage"
+      ]
+    },
+    "2026-12-08/6v6/wrecking-ball/adaptive-barrier/0": {
+      "sourceHash": "31e2bba29e93564d",
+      "direction": "nerf",
+      "note": "Major perk removed"
+    },
+    "2026-12-08/6v6/wrecking-ball/pack-rat/0": {
+      "sourceHash": "07010a8d344a8ae1",
+      "direction": "buff",
+      "note": "Returns as a minor perk"
+    },
+    "2026-12-08/6v6/wrecking-ball/pack-rat/1": {
+      "sourceHash": "b8da32e0f4a9fc82",
+      "direction": "buff",
+      "note": "Health packs heal for an extra 100 health",
+      "categories": [
+        "healing"
+      ]
+    },
+    "2026-12-08/6v6/zarya/energy/0": {
+      "sourceHash": "37b81abda7b0981c",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/anran/vermillion-ascent/1": {
+      "sourceHash": "d143be9987948015",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/ashe/coach-gun/0": {
+      "sourceHash": "9850bb690fde587b",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/emre/override-protocol/2": {
+      "sourceHash": "2ca1515c1ba87289",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/freja/take-aim/2": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/junkrat/frag-launcher/0": {
+      "sourceHash": "3d71ab2618413e21",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/junkrat/frag-launcher/1": {
+      "sourceHash": "10c2ee6eccf55cf8",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/reaper/trigger-finger/0": {
+      "sourceHash": "87ccf0e3545e7586",
+      "direction": "nerf",
+      "note": "No longer resets Dire Triggers' cooldown on reload",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/6v6/shion/joyride/2": {
+      "sourceHash": "0ce819511cc466b9",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/shion/joyride/3": {
+      "sourceHash": "110a0a6ebe13c81b",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/sojourn/dual-thrusters/0": {
+      "sourceHash": "bca5dc036aa51374",
+      "direction": "nerf",
+      "note": "Now also adds 2 seconds to Power Slide's cooldown",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/6v6/venture/deep-burrow/0": {
+      "sourceHash": "44862dd43ac23de9",
+      "direction": "nerf",
+      "categories": [
+        "mobility"
+      ]
+    },
+    "2026-12-08/6v6/venture/smart-excavator/0": {
+      "sourceHash": "702ffa5a80b6e892",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/venture/burrow/1": {
+      "sourceHash": "0d0548012f3bc2ff",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/ana/headhunter/0": {
+      "sourceHash": "fafa41883ffd0a29",
+      "direction": "nerf",
+      "note": "Critical hits now need a scoped shot",
+      "categories": [
+        "damage"
+      ]
+    },
+    "2026-12-08/6v6/doctrine/transfusion/1": {
+      "sourceHash": "70cda0e474c5b1e9",
+      "direction": "nerf",
+      "note": "No longer lowers cooldowns from healing done",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/6v6/doctrine/deliverance/2": {
+      "sourceHash": "d212765a94c5a0d0",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/juno/locked-on/0": {
+      "sourceHash": "cbf992d343a290ba",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/juno/pulsar-torpedoes/2": {
+      "sourceHash": "cae0e3d27f40bbce",
+      "direction": "nerf"
+    },
+    "2026-12-08/6v6/mizuki/healing-kasa/0": {
+      "sourceHash": "f4a97c811bc65031",
+      "direction": "nerf",
+      "stat": "Healing per bounce",
+      "note": "From 90/70/50/30 to 80/60/40/20",
+      "categories": [
+        "healing"
+      ]
+    },
+    "2026-12-08/6v6/wuyang/xuanwu-staff/2": {
+      "sourceHash": "d72b28aa71188a79",
+      "direction": "nerf"
+    },
+    "2026-12-08/stadium/freja/lille-f-lde/0": {
+      "sourceHash": "9ec0bf9fd87d8276",
+      "direction": "nerf"
+    }
+  },
+  "other": {}
+}

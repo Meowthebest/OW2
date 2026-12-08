@@ -121,6 +121,26 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "stadium",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 2,
+    "other": 0,
+    "review": 0
    }
   ],
   "mauga": [
@@ -211,6 +231,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 9,
     "other": 0,
     "review": 0
    }
@@ -305,6 +335,16 @@
     "nerfs": 2,
     "other": 0,
     "review": 4
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
+    "other": 0,
+    "review": 0
    }
   ],
   "reinhardt": [
@@ -397,6 +437,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
+    "other": 0,
+    "review": 0
    }
   ],
   "roadhog": [
@@ -479,6 +529,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 13,
+    "other": 0,
+    "review": 0
    }
   ],
   "sigma": [
@@ -559,6 +619,16 @@
     "classification": "nerf",
     "buffs": 0,
     "nerfs": 2,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
     "other": 0,
     "review": 0
    }
@@ -673,6 +743,26 @@
     "nerfs": 1,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 10,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "stadium",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 1,
+    "other": 0,
+    "review": 0
    }
   ],
   "wrecking-ball": [
@@ -755,6 +845,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 6,
+    "nerfs": 3,
+    "other": 0,
+    "review": 0
    }
   ],
   "zarya": [
@@ -856,6 +956,16 @@
     "buffs": 0,
     "nerfs": 0,
     "other": 1,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
     "review": 0
    }
   ],
@@ -969,6 +1079,16 @@
     "nerfs": 2,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 10,
+    "other": 0,
+    "review": 0
    }
   ],
   "ashe": [
@@ -1061,6 +1181,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
+    "other": 0,
+    "review": 0
    }
   ],
   "cassidy": [
@@ -1163,6 +1293,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 2,
+    "nerfs": 5,
+    "other": 1,
+    "review": 0
    }
   ],
   "echo": [
@@ -1243,6 +1383,16 @@
     "classification": "buff",
     "buffs": 1,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
     "other": 0,
     "review": 0
    }
@@ -1377,6 +1527,26 @@
     "nerfs": 0,
     "other": 1,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 8,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "stadium",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 2,
+    "other": 0,
+    "review": 0
    }
   ],
   "hanzo": [
@@ -1427,6 +1597,16 @@
     "classification": "nerf",
     "buffs": 0,
     "nerfs": 1,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 3,
     "other": 0,
     "review": 0
    }
@@ -1499,6 +1679,16 @@
     "classification": "nerf",
     "buffs": 0,
     "nerfs": 1,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 3,
     "other": 0,
     "review": 0
    }
@@ -1623,6 +1813,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 8,
+    "other": 0,
+    "review": 0
    }
   ],
   "soldier-76": [
@@ -1685,6 +1885,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 2,
+    "nerfs": 3,
+    "other": 0,
+    "review": 0
    }
   ],
   "sombra": [
@@ -1766,6 +1976,16 @@
     "buffs": 1,
     "nerfs": 2,
     "other": 1,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 2,
+    "nerfs": 6,
+    "other": 0,
     "review": 0
    }
   ],
@@ -1849,6 +2069,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "tracer": [
@@ -1941,6 +2171,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
+    "review": 0
    }
   ],
   "vendetta": [
@@ -2153,6 +2393,16 @@
     "nerfs": 2,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "widowmaker": [
@@ -2214,6 +2464,16 @@
     "buffs": 0,
     "nerfs": 0,
     "other": 1,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
     "review": 0
    }
   ],
@@ -2286,6 +2546,16 @@
     "buffs": 0,
     "nerfs": 0,
     "other": 1,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
     "review": 0
    }
   ],
@@ -2367,6 +2637,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
     "other": 0,
     "review": 0
    }
@@ -2491,6 +2771,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "lifeweaver": [
@@ -2573,6 +2863,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 4
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 8,
+    "other": 0,
+    "review": 0
    }
   ],
   "mercy": [
@@ -2695,6 +2995,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "moira": [
@@ -2777,6 +3087,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 1
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 9,
+    "other": 0,
+    "review": 0
    }
   ],
   "wuyang": [
@@ -2929,6 +3249,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "zenyatta": [
@@ -3051,6 +3381,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
+    "other": 0,
+    "review": 0
    }
   ],
   "doomfist": [
@@ -3163,6 +3503,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 4
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 6,
+    "other": 1,
+    "review": 0
    }
   ],
   "genji": [
@@ -3275,6 +3625,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 4,
+    "other": 0,
+    "review": 0
    }
   ],
   "sojourn": [
@@ -3344,6 +3704,26 @@
     "group": "stadium",
     "classification": "buff",
     "buffs": 1,
+    "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "stadium",
+    "classification": "buff",
+    "buffs": 2,
     "nerfs": 0,
     "other": 0,
     "review": 0
@@ -3449,6 +3829,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 3,
+    "other": 0,
+    "review": 0
    }
   ],
   "domina": [
@@ -3539,6 +3929,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 6,
     "other": 0,
     "review": 0
    }
@@ -3652,6 +4052,16 @@
     "buffs": 1,
     "nerfs": 0,
     "other": 4,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 8,
+    "other": 0,
     "review": 0
    }
   ],
@@ -3835,6 +4245,16 @@
     "nerfs": 2,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "mizuki": [
@@ -3967,6 +4387,16 @@
     "nerfs": 0,
     "other": 1,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "hazard": [
@@ -4069,6 +4499,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 8,
+    "other": 1,
+    "review": 0
    }
   ],
   "ramattra": [
@@ -4211,6 +4651,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 8,
+    "other": 0,
+    "review": 0
    }
   ],
   "junker-queen": [
@@ -4313,6 +4763,16 @@
     "nerfs": 0,
     "other": 1,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 6,
+    "other": 0,
+    "review": 0
    }
   ],
   "mei": [
@@ -4375,6 +4835,16 @@
     "nerfs": 1,
     "other": 0,
     "review": 1
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "bastion": [
@@ -4427,6 +4897,16 @@
     "nerfs": 1,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 5,
+    "other": 0,
+    "review": 0
    }
   ],
   "junkrat": [
@@ -4529,6 +5009,16 @@
     "nerfs": 0,
     "other": 1,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "symmetra": [
@@ -4571,6 +5061,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 3,
+    "other": 0,
+    "review": 0
    }
   ],
   "venture": [
@@ -4623,6 +5123,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 2
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 10,
+    "other": 0,
+    "review": 0
    }
   ],
   "ana": [
@@ -4755,6 +5265,16 @@
     "nerfs": 1,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "brigitte": [
@@ -4855,6 +5375,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 8,
     "other": 0,
     "review": 0
    }
@@ -4969,6 +5499,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 3
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "sierra": [
@@ -5041,6 +5581,16 @@
     "nerfs": 0,
     "other": 0,
     "review": 4
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 7,
+    "other": 0,
+    "review": 0
    }
   ],
   "shion": [
@@ -5101,6 +5651,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 2,
+    "nerfs": 9,
     "other": 0,
     "review": 0
    }
@@ -5165,6 +5725,16 @@
     "nerfs": 4,
     "other": 1,
     "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 5,
+    "nerfs": 8,
+    "other": 0,
+    "review": 0
    }
   ],
   "doctrine": [
@@ -5195,6 +5765,16 @@
     "classification": "nerf",
     "buffs": 0,
     "nerfs": 5,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-08",
+    "date": "2026-12-08",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 4,
+    "nerfs": 18,
     "other": 0,
     "review": 0
    }
