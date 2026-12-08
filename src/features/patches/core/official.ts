@@ -20,6 +20,8 @@ export interface RawHero {
   scope: CardGroup;
   forceDirection: 'bugfix' | 'qol' | null;
   hasDeveloperComment: boolean;
+  /** Listed under a heading such as "6v6 Hero Updates", so every line of it applies to 6v6. */
+  sixVsSix?: boolean;
   blocks: RawBlock[];
 }
 
@@ -104,7 +106,7 @@ function blocksFromFlow(container: Element): RawBlock[] {
   return blocks;
 }
 
-function parseHero(node: Element, context: { scope: CardGroup; role: Role | null; force: RawHero['forceDirection'] }): RawHero {
+function parseHero(node: Element, context: { scope: CardGroup; role: Role | null; force: RawHero['forceDirection']; sixVsSix: boolean }): RawHero {
   const name = text(node.querySelector('.PatchNotesHeroUpdate-name'));
   const hero = findHero(name);
   const blocks: RawBlock[] = [];
@@ -122,14 +124,16 @@ function parseHero(node: Element, context: { scope: CardGroup; role: Role | null
   // Powers and items only exist in Stadium, whatever the surrounding headings say.
   const looksLikeStadium = blocks.some((block) => block.title !== null && /\s[-–—]\s*(.*\bpower\b|.*\bitem\b)/i.test(block.title));
 
+  const scope: CardGroup = looksLikeStadium && context.scope === 'standard' ? 'stadium' : context.scope;
   return {
     name,
     heroId: hero?.id ?? null,
     // The section's role is what Blizzard published at the time, which matters for heroes that moved roles.
     role: context.role ?? hero?.role ?? null,
-    scope: looksLikeStadium && context.scope === 'standard' ? 'stadium' : context.scope,
+    scope,
     forceDirection: context.force,
     hasDeveloperComment: Boolean(node.querySelector('.PatchNotesHeroUpdate-dev')),
+    sixVsSix: context.sixVsSix && scope === 'standard',
     blocks,
   };
 }
@@ -182,6 +186,8 @@ export function parseOfficialDocument(document: Document): RawPatch[] {
     let isHotfix = false;
     let scope: CardGroup = 'standard';
     let bugFixContext = false;
+    // A season patch can list its 6v6 changes in a section of their own, after the 5v5 one, repeating the shared lines.
+    let sixVsSixContext = false;
     let roleHint: Role | null = null;
     let firstGeneric = true;
 
@@ -211,6 +217,9 @@ export function parseOfficialDocument(document: Document): RawPatch[] {
           scope = 'standard';
           bugFixContext = false;
         }
+        // "6v6 Hero Updates" holds until the next section of its own kind. A role heading or "General" sits inside it.
+        if (/\b6v6\b/i.test(title) && /\bhero/i.test(title)) sixVsSixContext = true;
+        else if (title && !roleFromTitle(title) && !/^general\b/i.test(title)) sixVsSixContext = false;
         // A role heading with its heroes in the next section, untitled.
         roleHint = roleFromTitle(title);
         if (title) other.push(...parseOtherSection(section, title));
@@ -220,8 +229,9 @@ export function parseOfficialDocument(document: Document): RawPatch[] {
       const force: RawHero['forceDirection'] = /bug fix/i.test(title) || bugFixContext ? 'bugfix' : /\bui updates\b/i.test(title) ? 'qol' : null;
       const sectionScope: CardGroup = /stadium/i.test(title) ? 'stadium' : /underwatch|community crafted|limited[- ]time/i.test(title) ? 'limited' : scope;
       const role = roleFromTitle(title) ?? (title ? null : roleHint);
+      const sixVsSix = sixVsSixContext || /\b6v6\b/i.test(title);
       for (const node of section.querySelectorAll('.PatchNotesHeroUpdate')) {
-        heroes.push(parseHero(node, { scope: sectionScope, role, force }));
+        heroes.push(parseHero(node, { scope: sectionScope, role, force, sixVsSix }));
       }
     }
 
@@ -383,7 +393,7 @@ export function normalizePatch(raw: RawPatch, options: NormalizeOptions): Normal
     change.classifiedBy = 'review';
   };
 
-  const pushChange = (hero: { id: string; name: string; role: Role | null }, scope: CardGroup, title: string | null, line: string, force: RawHero['forceDirection'], isFixList: boolean) => {
+  const pushChange = (hero: { id: string; name: string; role: Role | null }, scope: CardGroup, title: string | null, line: string, force: RawHero['forceDirection'], isFixList: boolean, listedSixVsSix = false) => {
     // Some patches put the perk's name inside the line rather than in a heading above it.
     const inline = /^(.{2,40}?)\s+[-–—]\s+((?:Minor|Major) Perk)\s+(.+)$/i.exec(line);
     const inlineHead = inline && !title ? `${inline[1]} - ${inline[2]}` : null;
@@ -391,7 +401,7 @@ export function normalizePatch(raw: RawPatch, options: NormalizeOptions): Normal
     const head = splitBlockTitle(isFixList ? null : inlineHead ?? title);
     const parsed = parseLine(rest);
     const titleIsSixVsSix = !isFixList && title !== null && /\b6v6\b/i.test(title);
-    const lineScope: Scope = (parsed.sixVsSix || titleIsSixVsSix) && scope === 'standard' ? '6v6' : scope;
+    const lineScope: Scope = (parsed.sixVsSix || titleIsSixVsSix || listedSixVsSix) && scope === 'standard' ? '6v6' : scope;
     const abilityKey = isFixList ? 'fix' : head.ability ? slug(head.ability) : 'base';
     const counterKey = `${lineScope}/${hero.id}/${abilityKey}`;
     const index = counters.get(counterKey) ?? 0;
@@ -448,7 +458,7 @@ export function normalizePatch(raw: RawPatch, options: NormalizeOptions): Normal
     const hero = { id: rawHero.heroId ?? slug(rawHero.name), name: known?.name ?? rawHero.name.replace(/\s*\([^)]*\)\s*$/, ''), role: rawHero.role };
     noteFor(hero.id, rawHero.scope, rawHero.hasDeveloperComment);
     for (const block of rawHero.blocks) {
-      for (const line of block.lines) pushChange(hero, rawHero.scope, block.title, line, rawHero.forceDirection, false);
+      for (const line of block.lines) pushChange(hero, rawHero.scope, block.title, line, rawHero.forceDirection, false, Boolean(rawHero.sixVsSix));
     }
   }
 

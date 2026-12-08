@@ -436,6 +436,23 @@ await test('headings set the format, and Stadium stays apart from standard play'
   assert.equal(main.counts.sixVsSix, 1);
 });
 
+await test('a "6v6 Hero Updates" section makes every line in it 6v6, until the next section', () => {
+  // As in the December 8, 2026 notes: the same line under both headings, then a 6v6-only one, then Stadium.
+  const chaingun = ['Incendiary Chaingun', ['Shots to ignite Tank heroes increased from 10 to 15']];
+  const html = page(patchHtml('2026-12-08', 'T', [
+    generic('5v5 Hero Updates', generalUpdate('General', '<ul><li>Knockback removed.</li></ul>')),
+    heroSection('Tank', [heroBlock('Mauga', { abilities: [chaingun] })]),
+    generic('6v6 Hero Updates', generalUpdate('General', '<ul><li>Knockback removed.</li></ul>')),
+    heroSection('Tank', [heroBlock('Mauga', { abilities: [chaingun] }), heroBlock('Orisa', { abilities: [['Energy Javelin', ['Base impact damage reduced from 70 to 50.']]] })]),
+    generic('Stadium Updates'),
+    heroSection('Damage', [heroBlock('Genji', { abilities: [['Deflect', ['Duration reduced from 2 to 1.5 seconds.']]] })]),
+  ]));
+  const patch = normalized(parseHtml(html)[0]);
+  assert.deepEqual(patch.changes.map((change) => change.id.replace('2026-12-08/', '')), ['standard/mauga/incendiary-chaingun/0', '6v6/mauga/incendiary-chaingun/0', '6v6/orisa/energy-javelin/0', 'stadium/genji/deflect/0']);
+  assert.equal(patch.counts.sixVsSix, 2);
+  assert.equal(patch.counts.stadiumChanges, 1);
+});
+
 await test('a generic role heading does not end a limited-time mode section', () => {
   const limited = normalized(byDate['2026-03-14']);
   assert.ok(limited.changes.every((change) => change.scope === 'limited'));
