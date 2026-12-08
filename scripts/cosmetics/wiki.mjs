@@ -1067,18 +1067,24 @@ export function parseSeasonList(text, { era }) {
 
 /** What the Battle Pass page says about buying a past pass. Null if it says nothing the site can state exactly. */
 export function parseUnvaultRules(text, pageTitle) {
-  const section = sectionOf(text, 'Unvaulted Battle Passes');
+  // The wiki renamed this heading on December 3, 2026, to match the game. Both names are read.
+  const section = sectionOf(text, 'Unvaulted Passes') ?? sectionOf(text, 'Unvaulted Battle Passes');
   if (!section) return null;
-  const coins = /costs?\s+([\d,]+)\s*\{\{\s*Coins\s*\}\}/i.exec(section);
+  // "costs 1000 {{Coins}}", or since then "cost {{Coins|1000|y}}".
+  const coins = /costs?\s+([\d,]+)\s*\{\{\s*Coins\s*\}\}/i.exec(section) ?? /costs?\s+\{\{\s*Coins\s*\|\s*([\d,]+)/i.exec(section);
   if (!coins) return null;
-  const words = plainText(section).toLowerCase();
+  // Currency and item templates read as their names, so "{{Mythic Prisms|y}}" counts as Mythic Prisms.
+  const named = section.replace(/\{\{\s*(Mythic Prisms|Coins|Credits|XP Boost)\s*(?:\|[^{}]*)?\}\}/gi, '$1');
+  const words = plainText(named).toLowerCase();
+  // What's left out is read from the sentence that says so, so the price's own "Coins" doesn't count as one.
+  const leftOut = words.split(/(?<=\.)\s+/).filter((sentence) => /not included/.test(sentence)).join(' ');
   const excludes = [
     [/mythic skin/, 'Mythic skins'],
     [/mythic prisms/, 'Mythic Prisms'],
-    [/overwatch coins/, 'Overwatch Coins'],
+    [/\bcoins\b/, 'Overwatch Coins'],
     [/player titles/, 'Player titles'],
-    [/xp boosts/, 'XP boosts'],
-  ].filter(([pattern]) => pattern.test(words)).map(([, label]) => label);
+    [/xp boosts?/, 'XP boosts'],
+  ].filter(([pattern]) => pattern.test(leftOut)).map(([, label]) => label);
   const since = /reign of talon season (\d+)/i.exec(words);
   return { coins: Number(coins[1].replace(/,/g, '')), since: since ? `2026-s${since[1]}` : null, excludes, sources: [{ source: 'Overwatch Wiki', title: pageTitle, url: pageUrl(pageTitle), checkedAt: null }] };
 }

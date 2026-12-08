@@ -3,11 +3,21 @@
   "player-icon.advanced-wearables-domjna": "player-icon.domina.advanced-wearables-domina"
  },
  "hide": [
-  "highlight-intro.doctrine.s"
+  "highlight-intro.doctrine.s",
+  "weapon-skin.zarya.treblemaker",
+  "zarya-treblemaker-weapon",
+  "highlight-intro.hudson.s",
+  "highlight-intro.hudson.xyciw7o"
  ],
  "set": {
   "player-icon.domina.advanced-wearables-domina": {
    "name": "Advanced Wearables Domina"
+  },
+  "weapon-skin.zarya.nova-reactor": {
+   "season": "2026-s6"
+  },
+  "zarya-nova-reactor-weapon": {
+   "season": "2026-s6"
   }
  },
  "listingNames": {

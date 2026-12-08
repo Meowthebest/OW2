@@ -1148,6 +1148,43 @@
   ]
  },
  {
+  "id": "ashe-shadow-chrysalis",
+  "name": "Shadow Chrysalis",
+  "kind": "skin",
+  "hero": "ashe",
+  "season": "2026-s6",
+  "file": "Ashe Skin Shadow Chrysalis.png",
+  "options": [
+   {
+    "name": "Ability VFX",
+    "count": 2
+   },
+   {
+    "name": "Skin VFX",
+    "count": 2
+   },
+   {
+    "name": "TBA",
+    "count": 3
+   },
+   {
+    "name": "Color",
+    "count": 3
+   }
+  ],
+  "levels": [],
+  "prisms": 50,
+  "note": null,
+  "sources": [
+   {
+    "source": "Overwatch Wiki",
+    "title": "Mythic Skins",
+    "url": "https://overwatch.wiki/w/Mythic_Skins",
+    "checkedAt": null
+   }
+  ]
+ },
+ {
   "id": "reinhardt-bound-demon-weapon",
   "name": "Bound Demon",
   "kind": "weapon",
@@ -1758,6 +1795,46 @@
     "source": "Overwatch Wiki",
     "title": "Mythic Skins",
     "url": "https://overwatch.wiki/w/Mythic_Skins",
+    "checkedAt": null
+   }
+  ]
+ },
+ {
+  "id": "zarya-treblemaker-weapon",
+  "name": "Treblemaker",
+  "kind": "weapon",
+  "hero": "zarya",
+  "season": "2026-s6",
+  "file": "Zarya Weapon Skin Nova Reactor.png",
+  "options": [],
+  "levels": [],
+  "prisms": null,
+  "note": null,
+  "sources": [
+   {
+    "source": "Overwatch Wiki",
+    "title": "Mythic Skins",
+    "url": "https://overwatch.wiki/w/Mythic_Skins",
+    "checkedAt": null
+   }
+  ]
+ },
+ {
+  "id": "zarya-nova-reactor-weapon",
+  "name": "Nova Reactor",
+  "kind": "weapon",
+  "hero": "zarya",
+  "season": null,
+  "file": "Zarya Weapon Skin Nova Reactor.png",
+  "options": [],
+  "levels": [],
+  "prisms": 50,
+  "note": null,
+  "sources": [
+   {
+    "source": "Overwatch Wiki",
+    "title": "Zarya/Cosmetics",
+    "url": "https://overwatch.wiki/w/Zarya/Cosmetics",
     "checkedAt": null
    }
   ]

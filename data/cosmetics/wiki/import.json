@@ -1,192 +1,192 @@
 {
- "exportedAt": "2026-11-05T18:02:42.826Z",
- "pages": 644,
- "records": 15642,
+ "exportedAt": "2026-12-08T20:16:59.356Z",
+ "pages": 671,
+ "records": 15692,
  "parsedPages": [
   {
    "title": "D.Va/Cosmetics",
-   "timestamp": "2026-08-12T03:06:11Z",
+   "timestamp": "2026-12-06T23:31:01Z",
    "records": 86
   },
   {
    "title": "Doomfist/Cosmetics",
-   "timestamp": "2026-09-22T22:15:58Z",
+   "timestamp": "2026-12-06T23:31:15Z",
    "records": 86
   },
   {
    "title": "Junker Queen/Cosmetics",
-   "timestamp": "2026-08-12T03:43:13Z",
+   "timestamp": "2026-12-06T23:31:23Z",
    "records": 38
   },
   {
    "title": "Orisa/Cosmetics",
-   "timestamp": "2026-09-09T10:47:27Z",
+   "timestamp": "2026-12-06T23:31:37Z",
    "records": 86
   },
   {
    "title": "Ramattra/Cosmetics",
-   "timestamp": "2026-08-12T13:56:31Z",
+   "timestamp": "2026-12-06T23:31:38Z",
    "records": 38
   },
   {
    "title": "Reinhardt/Cosmetics",
-   "timestamp": "2026-09-09T10:46:59Z",
+   "timestamp": "2026-12-06T23:31:40Z",
    "records": 86
   },
   {
    "title": "Roadhog/Cosmetics",
-   "timestamp": "2026-10-17T16:11:03Z",
+   "timestamp": "2026-12-06T23:31:40Z",
    "records": 86
   },
   {
    "title": "Sigma/Cosmetics",
-   "timestamp": "2026-08-12T14:05:13Z",
+   "timestamp": "2026-12-06T23:31:42Z",
    "records": 86
   },
   {
    "title": "Winston/Cosmetics",
-   "timestamp": "2026-08-12T15:16:08Z",
+   "timestamp": "2026-12-06T23:31:51Z",
    "records": 86
   },
   {
    "title": "Wrecking Ball/Cosmetics",
-   "timestamp": "2026-08-12T15:16:52Z",
+   "timestamp": "2026-12-06T23:31:52Z",
    "records": 86
   },
   {
    "title": "Zarya/Cosmetics",
-   "timestamp": "2026-08-12T15:18:21Z",
+   "timestamp": "2026-12-07T22:13:43Z",
    "records": 86
   },
   {
    "title": "Ashe/Cosmetics",
-   "timestamp": "2026-09-09T10:45:28Z",
+   "timestamp": "2026-12-06T23:30:30Z",
    "records": 86
   },
   {
    "title": "Bastion/Cosmetics",
-   "timestamp": "2026-08-12T02:33:45Z",
+   "timestamp": "2026-12-06T23:30:40Z",
    "records": 86
   },
   {
    "title": "Cassidy/Cosmetics",
-   "timestamp": "2026-09-09T10:45:17Z",
+   "timestamp": "2026-12-06T23:30:52Z",
    "records": 38
   },
   {
    "title": "Echo/Cosmetics",
-   "timestamp": "2026-08-12T03:20:18Z",
+   "timestamp": "2026-12-06T23:31:15Z",
    "records": 86
   },
   {
    "title": "Genji/Cosmetics",
-   "timestamp": "2026-08-12T03:34:33Z",
+   "timestamp": "2026-12-06T23:31:18Z",
    "records": 86
   },
   {
    "title": "Hanzo/Cosmetics",
-   "timestamp": "2026-09-09T10:48:03Z",
+   "timestamp": "2026-12-06T23:31:18Z",
    "records": 86
   },
   {
    "title": "Junkrat/Cosmetics",
-   "timestamp": "2026-09-09T10:47:12Z",
+   "timestamp": "2026-12-06T23:31:24Z",
    "records": 86
   },
   {
    "title": "Mei/Cosmetics",
-   "timestamp": "2026-09-09T10:46:24Z",
+   "timestamp": "2026-12-06T23:31:34Z",
    "records": 86
   },
   {
    "title": "Pharah/Cosmetics",
-   "timestamp": "2026-08-12T13:52:31Z",
+   "timestamp": "2026-12-06T23:31:38Z",
    "records": 86
   },
   {
    "title": "Reaper/Cosmetics",
-   "timestamp": "2026-09-09T10:46:47Z",
+   "timestamp": "2026-12-06T23:31:39Z",
    "records": 86
   },
   {
    "title": "Sojourn/Cosmetics",
-   "timestamp": "2026-09-09T10:44:23Z",
+   "timestamp": "2026-12-06T23:31:43Z",
    "records": 38
   },
   {
    "title": "Soldier: 76/Cosmetics",
-   "timestamp": "2026-09-09T10:45:04Z",
+   "timestamp": "2026-12-06T23:31:44Z",
    "records": 86
   },
   {
    "title": "Symmetra/Cosmetics",
-   "timestamp": "2026-08-12T15:11:45Z",
+   "timestamp": "2026-12-06T23:31:45Z",
    "records": 86
   },
   {
    "title": "Torbjörn/Cosmetics",
-   "timestamp": "2026-08-12T15:12:27Z",
+   "timestamp": "2026-12-06T23:31:46Z",
    "records": 86
   },
   {
    "title": "Tracer/Cosmetics",
-   "timestamp": "2026-09-09T10:46:11Z",
+   "timestamp": "2026-12-06T23:31:47Z",
    "records": 86
   },
   {
    "title": "Widowmaker/Cosmetics",
-   "timestamp": "2026-09-22T22:17:06Z",
+   "timestamp": "2026-12-06T23:31:50Z",
    "records": 86
   },
   {
    "title": "Ana/Cosmetics",
-   "timestamp": "2026-09-09T10:45:50Z",
+   "timestamp": "2026-12-06T23:29:58Z",
    "records": 86
   },
   {
    "title": "Baptiste/Cosmetics",
-   "timestamp": "2026-09-09T12:44:05Z",
+   "timestamp": "2026-12-06T23:30:37Z",
    "records": 86
   },
   {
    "title": "Brigitte/Cosmetics",
-   "timestamp": "2026-08-12T02:34:41Z",
+   "timestamp": "2026-12-06T23:30:50Z",
    "records": 86
   },
   {
    "title": "Lúcio/Cosmetics",
-   "timestamp": "2026-10-05T21:45:47Z",
+   "timestamp": "2026-12-06T23:31:32Z",
    "records": 38
   },
   {
    "title": "Mercy/Cosmetics",
-   "timestamp": "2026-09-09T10:50:00Z",
+   "timestamp": "2026-12-06T23:31:35Z",
    "records": 86
   },
   {
    "title": "Moira/Cosmetics",
-   "timestamp": "2026-08-12T13:47:43Z",
+   "timestamp": "2026-12-06T23:31:36Z",
    "records": 86
   },
   {
    "title": "Sombra/Cosmetics",
-   "timestamp": "2026-08-12T15:06:00Z",
+   "timestamp": "2026-12-06T23:31:45Z",
    "records": 86
   },
   {
    "title": "Zenyatta/Cosmetics",
-   "timestamp": "2026-08-12T15:19:01Z",
+   "timestamp": "2026-12-06T23:31:54Z",
    "records": 86
   },
   {
    "title": "Weapon Skins",
-   "timestamp": "2026-11-03T23:50:39Z",
+   "timestamp": "2026-12-08T08:43:11Z",
    "records": 15
   },
   {
    "title": "Weapon Charms",
-   "timestamp": "2026-10-20T22:17:32Z",
-   "records": 507
+   "timestamp": "2026-11-12T13:24:41Z",
+   "records": 509
   },
   {
    "title": "Souvenirs",
@@ -210,28 +210,23 @@
   },
   {
    "title": "Mythic Skins",
-   "timestamp": "2026-11-03T03:35:04Z",
-   "records": 47
+   "timestamp": "2026-12-07T22:18:07Z",
+   "records": 49
   },
   {
    "title": "Battle Pass",
-   "timestamp": "2026-10-12T22:57:38Z",
+   "timestamp": "2026-12-03T10:25:40Z",
    "records": 94
   },
   {
-   "title": "Season/2026",
-   "timestamp": "2026-11-03T23:24:06Z",
-   "records": 5
+   "title": "List of previous Battle Passes/2022-2026",
+   "timestamp": "2026-09-23T13:50:45Z",
+   "records": 2001
   },
   {
-   "title": "Overwatch Esports",
-   "timestamp": "2026-09-25T16:12:00Z",
-   "records": 165
-  },
-  {
-   "title": "Overwatch League",
-   "timestamp": "2024-10-19T20:31:50Z",
-   "records": 145
+   "title": "List of previous Battle Passes/2026",
+   "timestamp": "2026-10-13T11:45:20Z",
+   "records": 376
   },
   {
    "title": "Template:D.Mon VP",
@@ -255,13 +250,13 @@
   },
   {
    "title": "Template:D.Mon Skins",
-   "timestamp": "2026-10-06T23:13:27Z",
-   "records": 8
+   "timestamp": "2026-12-07T22:02:41Z",
+   "records": 9
   },
   {
    "title": "Template:D.Va Skins",
-   "timestamp": "2026-11-03T23:19:54Z",
-   "records": 61
+   "timestamp": "2026-12-07T22:03:29Z",
+   "records": 62
   },
   {
    "title": "Template:D.Va Emotes",
@@ -310,8 +305,8 @@
   },
   {
    "title": "Template:Domina Skins",
-   "timestamp": "2026-10-06T23:23:29Z",
-   "records": 14
+   "timestamp": "2026-12-07T22:04:24Z",
+   "records": 16
   },
   {
    "title": "Template:Doomfist VP",
@@ -385,8 +380,8 @@
   },
   {
    "title": "Template:Junker Queen Skins",
-   "timestamp": "2026-10-20T01:52:34Z",
-   "records": 28
+   "timestamp": "2026-12-07T21:39:52Z",
+   "records": 29
   },
   {
    "title": "Template:Mauga VP",
@@ -435,8 +430,8 @@
   },
   {
    "title": "Template:Orisa Skins",
-   "timestamp": "2026-08-12T11:41:37Z",
-   "records": 38
+   "timestamp": "2026-12-07T21:40:46Z",
+   "records": 39
   },
   {
    "title": "Template:Orisa Weapon Skins",
@@ -465,13 +460,13 @@
   },
   {
    "title": "Template:Ramattra Skins",
-   "timestamp": "2026-10-22T08:11:37Z",
-   "records": 34
+   "timestamp": "2026-12-07T21:47:02Z",
+   "records": 35
   },
   {
    "title": "Template:Reinhardt Skins",
-   "timestamp": "2026-10-10T01:58:03Z",
-   "records": 57
+   "timestamp": "2026-12-07T21:46:01Z",
+   "records": 58
   },
   {
    "title": "Template:Reinhardt VP",
@@ -500,8 +495,8 @@
   },
   {
    "title": "Template:Roadhog Skins",
-   "timestamp": "2026-11-03T03:41:00Z",
-   "records": 43
+   "timestamp": "2026-12-07T21:45:02Z",
+   "records": 44
   },
   {
    "title": "Template:Roadhog VP",
@@ -580,7 +575,7 @@
   },
   {
    "title": "Template:Wrecking Ball Emotes",
-   "timestamp": "2026-08-25T15:19:29Z",
+   "timestamp": "2026-11-27T10:31:44Z",
    "records": 11
   },
   {
@@ -595,8 +590,8 @@
   },
   {
    "title": "Template:Wrecking Ball Skins",
-   "timestamp": "2026-01-28T03:02:50Z",
-   "records": 31
+   "timestamp": "2026-12-07T21:43:56Z",
+   "records": 32
   },
   {
    "title": "Template:Zarya Skins",
@@ -624,6 +619,36 @@
    "records": 46
   },
   {
+   "title": "Template:Zarya Weapon Skins",
+   "timestamp": "2026-12-07T22:14:59Z",
+   "records": 1
+  },
+  {
+   "title": "Template:Hudson Skins",
+   "timestamp": "2026-12-07T22:31:54Z",
+   "records": 2
+  },
+  {
+   "title": "Template:Hudson Intros",
+   "timestamp": "2026-12-08T08:04:24Z",
+   "records": 3
+  },
+  {
+   "title": "Template:Hudson Emotes",
+   "timestamp": "2026-12-08T14:14:24Z",
+   "records": 2
+  },
+  {
+   "title": "Template:Hudson VP",
+   "timestamp": "2026-12-08T08:07:20Z",
+   "records": 2
+  },
+  {
+   "title": "Template:Hudson Sprays",
+   "timestamp": "2026-12-08T08:11:02Z",
+   "records": 3
+  },
+  {
    "title": "Template:Anran VP",
    "timestamp": "2026-10-07T14:06:38Z",
    "records": 6
@@ -635,7 +660,7 @@
   },
   {
    "title": "Template:Anran Sprays",
-   "timestamp": "2026-11-04T13:55:46Z",
+   "timestamp": "2026-11-10T22:19:57Z",
    "records": 14
   },
   {
@@ -645,8 +670,8 @@
   },
   {
    "title": "Template:Anran Skins",
-   "timestamp": "2026-11-03T23:42:03Z",
-   "records": 20
+   "timestamp": "2026-12-07T22:05:11Z",
+   "records": 21
   },
   {
    "title": "Template:Ashe VP",
@@ -670,8 +695,8 @@
   },
   {
    "title": "Template:Ashe Skins",
-   "timestamp": "2026-11-03T23:43:14Z",
-   "records": 55
+   "timestamp": "2026-12-07T21:38:41Z",
+   "records": 56
   },
   {
    "title": "Template:Ashe Weapon Skins",
@@ -785,8 +810,8 @@
   },
   {
    "title": "Template:Emre Skins",
-   "timestamp": "2026-10-05T23:47:21Z",
-   "records": 16
+   "timestamp": "2026-12-07T22:05:57Z",
+   "records": 17
   },
   {
    "title": "Template:Freja VP",
@@ -810,8 +835,8 @@
   },
   {
    "title": "Template:Freja Skins",
-   "timestamp": "2026-11-03T23:22:47Z",
-   "records": 22
+   "timestamp": "2026-12-07T21:41:31Z",
+   "records": 23
   },
   {
    "title": "Template:Genji Skins",
@@ -845,8 +870,8 @@
   },
   {
    "title": "Template:Hanzo Skins",
-   "timestamp": "2026-10-19T18:58:21Z",
-   "records": 51
+   "timestamp": "2026-12-07T21:37:47Z",
+   "records": 52
   },
   {
    "title": "Template:Hanzo VP",
@@ -880,8 +905,8 @@
   },
   {
    "title": "Template:Junkrat Skins",
-   "timestamp": "2026-10-20T02:28:16Z",
-   "records": 40
+   "timestamp": "2026-12-07T22:06:48Z",
+   "records": 41
   },
   {
    "title": "Template:Junkrat VP",
@@ -930,7 +955,7 @@
   },
   {
    "title": "Template:Mei Emotes",
-   "timestamp": "2026-04-18T08:03:07Z",
+   "timestamp": "2026-11-27T10:15:04Z",
    "records": 17
   },
   {
@@ -945,8 +970,8 @@
   },
   {
    "title": "Template:Pharah Skins",
-   "timestamp": "2026-08-12T07:33:57Z",
-   "records": 43
+   "timestamp": "2026-12-07T22:07:30Z",
+   "records": 44
   },
   {
    "title": "Template:Pharah VP",
@@ -985,7 +1010,7 @@
   },
   {
    "title": "Template:Reaper Emotes",
-   "timestamp": "2026-06-17T13:09:39Z",
+   "timestamp": "2026-11-27T10:19:19Z",
    "records": 17
   },
   {
@@ -1050,8 +1075,8 @@
   },
   {
    "title": "Template:Sierra Skins",
-   "timestamp": "2026-10-06T23:29:42Z",
-   "records": 10
+   "timestamp": "2026-12-07T22:08:28Z",
+   "records": 11
   },
   {
    "title": "Template:Sojourn VP",
@@ -1115,8 +1140,8 @@
   },
   {
    "title": "Template:Symmetra Skins",
-   "timestamp": "2026-10-05T23:44:46Z",
-   "records": 44
+   "timestamp": "2026-11-20T22:54:31Z",
+   "records": 45
   },
   {
    "title": "Template:Symmetra VP",
@@ -1130,7 +1155,7 @@
   },
   {
    "title": "Template:Symmetra Emotes",
-   "timestamp": "2026-04-18T08:10:15Z",
+   "timestamp": "2026-11-27T10:29:46Z",
    "records": 10
   },
   {
@@ -1140,8 +1165,8 @@
   },
   {
    "title": "Template:Torbjörn Skins",
-   "timestamp": "2026-10-16T07:49:44Z",
-   "records": 37
+   "timestamp": "2026-12-07T21:42:27Z",
+   "records": 38
   },
   {
    "title": "Template:Torbjörn VP",
@@ -1165,8 +1190,8 @@
   },
   {
    "title": "Template:Tracer Skins",
-   "timestamp": "2026-08-21T22:46:53Z",
-   "records": 56
+   "timestamp": "2026-12-07T22:10:21Z",
+   "records": 57
   },
   {
    "title": "Template:Tracer VP",
@@ -1250,8 +1275,8 @@
   },
   {
    "title": "Template:Widowmaker Skins",
-   "timestamp": "2026-11-03T23:35:39Z",
-   "records": 60
+   "timestamp": "2026-12-07T22:11:05Z",
+   "records": 61
   },
   {
    "title": "Template:Widowmaker VP",
@@ -1279,31 +1304,6 @@
    "records": 1
   },
   {
-   "title": "Template:Doctrine Skins",
-   "timestamp": "2026-10-07T22:08:49Z",
-   "records": 6
-  },
-  {
-   "title": "Template:Doctrine Intros",
-   "timestamp": "2026-10-07T22:13:32Z",
-   "records": 3
-  },
-  {
-   "title": "Template:Doctrine Emotes",
-   "timestamp": "2026-10-07T22:12:07Z",
-   "records": 4
-  },
-  {
-   "title": "Template:Doctrine VP",
-   "timestamp": "2026-10-07T22:10:22Z",
-   "records": 3
-  },
-  {
-   "title": "Template:Doctrine Sprays",
-   "timestamp": "2026-10-07T22:06:12Z",
-   "records": 5
-  },
-  {
    "title": "Template:Ana Intros",
    "timestamp": "2026-08-12T02:17:47Z",
    "records": 9
@@ -1315,8 +1315,8 @@
   },
   {
    "title": "Template:Ana Skins",
-   "timestamp": "2026-10-19T00:25:29Z",
-   "records": 62
+   "timestamp": "2026-12-07T21:37:01Z",
+   "records": 63
   },
   {
    "title": "Template:Ana Emotes",
@@ -1394,6 +1394,31 @@
    "records": 45
   },
   {
+   "title": "Template:Doctrine Skins",
+   "timestamp": "2026-10-07T22:08:49Z",
+   "records": 6
+  },
+  {
+   "title": "Template:Doctrine Intros",
+   "timestamp": "2026-10-07T22:13:32Z",
+   "records": 3
+  },
+  {
+   "title": "Template:Doctrine Emotes",
+   "timestamp": "2026-10-07T22:12:07Z",
+   "records": 4
+  },
+  {
+   "title": "Template:Doctrine VP",
+   "timestamp": "2026-10-07T22:10:22Z",
+   "records": 3
+  },
+  {
+   "title": "Template:Doctrine Sprays",
+   "timestamp": "2026-12-08T08:08:36Z",
+   "records": 5
+  },
+  {
    "title": "Template:Illari VP",
    "timestamp": "2026-04-17T14:52:09Z",
    "records": 12
@@ -1445,8 +1470,8 @@
   },
   {
    "title": "Template:Jetpack Cat Skins",
-   "timestamp": "2026-10-06T23:28:44Z",
-   "records": 24
+   "timestamp": "2026-12-07T22:09:36Z",
+   "records": 26
   },
   {
    "title": "Template:Juno VP",
@@ -1460,8 +1485,8 @@
   },
   {
    "title": "Template:Juno Sprays",
-   "timestamp": "2026-11-04T13:53:45Z",
-   "records": 41
+   "timestamp": "2026-11-10T22:16:27Z",
+   "records": 42
   },
   {
    "title": "Template:Juno Intros",
@@ -1500,8 +1525,8 @@
   },
   {
    "title": "Template:Kiriko Skins",
-   "timestamp": "2026-11-03T23:45:26Z",
-   "records": 54
+   "timestamp": "2026-12-07T22:12:06Z",
+   "records": 56
   },
   {
    "title": "Template:Kiriko Overwatch League",
@@ -1535,8 +1560,8 @@
   },
   {
    "title": "Template:Lifeweaver Skins",
-   "timestamp": "2026-10-15T03:14:47Z",
-   "records": 44
+   "timestamp": "2026-12-07T22:12:43Z",
+   "records": 46
   },
   {
    "title": "Template:Lifeweaver Overwatch League",
@@ -1545,8 +1570,8 @@
   },
   {
    "title": "Template:Lúcio Skins",
-   "timestamp": "2026-10-06T23:28:08Z",
-   "records": 50
+   "timestamp": "2026-11-20T22:47:55Z",
+   "records": 51
   },
   {
    "title": "Template:Lúcio VP",
@@ -1680,8 +1705,8 @@
   },
   {
    "title": "Template:Sombra Skins",
-   "timestamp": "2026-08-21T22:44:53Z",
-   "records": 49
+   "timestamp": "2026-11-20T22:55:06Z",
+   "records": 50
   },
   {
    "title": "Template:Wuyang VP",
@@ -1695,7 +1720,7 @@
   },
   {
    "title": "Template:Wuyang Sprays",
-   "timestamp": "2026-11-04T14:02:30Z",
+   "timestamp": "2026-11-10T22:19:10Z",
    "records": 19
   },
   {
@@ -1869,8 +1894,13 @@
    "records": 25
   },
   {
+   "title": "Overwatch League",
+   "timestamp": "2026-11-27T20:56:45Z",
+   "records": 145
+  },
+  {
    "title": "Halloween Terror cosmetics",
-   "timestamp": "2026-10-17T09:52:11Z",
+   "timestamp": "2026-11-26T08:02:57Z",
    "records": 72
   },
   {
@@ -1895,12 +1925,12 @@
   },
   {
    "title": "Winter Wonderland cosmetics",
-   "timestamp": "2026-09-09T03:06:38Z",
+   "timestamp": "2026-11-26T08:02:17Z",
    "records": 85
   },
   {
    "title": "Overwatch Champions Series",
-   "timestamp": "2026-09-18T19:09:34Z",
+   "timestamp": "2026-11-27T21:28:53Z",
    "records": 0
   },
   {
@@ -1980,7 +2010,7 @@
   },
   {
    "title": "Template:Collaboration Events Name Cards",
-   "timestamp": "2026-11-04T16:09:38Z",
+   "timestamp": "2026-11-11T11:47:02Z",
    "records": 142
   },
   {
@@ -1990,8 +2020,8 @@
   },
   {
    "title": "Template:Overwatch Esports Name Cards",
-   "timestamp": "2026-09-18T07:23:24Z",
-   "records": 155
+   "timestamp": "2026-12-06T16:41:36Z",
+   "records": 157
   },
   {
    "title": "Template:Pride Name Cards",
@@ -2014,9 +2044,299 @@
    "records": 24
   },
   {
+   "title": "Season/2022-2026",
+   "timestamp": "2026-11-02T19:04:45Z",
+   "records": 20
+  },
+  {
+   "title": "Season/2026",
+   "timestamp": "2026-12-08T19:16:29Z",
+   "records": 6
+  },
+  {
+   "title": "Overwatch Esports",
+   "timestamp": "2026-09-25T16:12:00Z",
+   "records": 165
+  },
+  {
+   "title": "D.Mon/Quotes",
+   "timestamp": "2026-11-26T22:13:48Z",
+   "records": 17
+  },
+  {
+   "title": "D.Va/Quotes",
+   "timestamp": "2026-12-01T21:25:32Z",
+   "records": 45
+  },
+  {
+   "title": "Domina/Quotes",
+   "timestamp": "2026-11-25T23:01:34Z",
+   "records": 16
+  },
+  {
+   "title": "Doomfist/Quotes",
+   "timestamp": "2026-11-26T12:29:19Z",
+   "records": 45
+  },
+  {
+   "title": "Hazard/Quotes",
+   "timestamp": "2026-11-26T13:32:51Z",
+   "records": 15
+  },
+  {
+   "title": "Junker Queen/Quotes",
+   "timestamp": "2026-11-28T01:50:39Z",
+   "records": 25
+  },
+  {
+   "title": "Mauga/Quotes",
+   "timestamp": "2026-11-26T13:38:49Z",
+   "records": 21
+  },
+  {
+   "title": "Orisa/Quotes",
+   "timestamp": "2026-11-25T23:16:34Z",
+   "records": 45
+  },
+  {
+   "title": "Ramattra/Quotes",
+   "timestamp": "2026-12-03T17:24:09Z",
+   "records": 36
+  },
+  {
+   "title": "Reinhardt/Quotes",
+   "timestamp": "2026-11-30T09:17:50Z",
+   "records": 46
+  },
+  {
+   "title": "Roadhog/Quotes",
+   "timestamp": "2026-11-29T08:45:31Z",
+   "records": 42
+  },
+  {
+   "title": "Sigma/Quotes",
+   "timestamp": "2026-11-25T23:19:52Z",
+   "records": 43
+  },
+  {
+   "title": "Winston/Quotes",
+   "timestamp": "2026-12-03T21:10:22Z",
+   "records": 39
+  },
+  {
+   "title": "Wrecking Ball/Quotes",
+   "timestamp": "2026-11-25T23:25:04Z",
+   "records": 38
+  },
+  {
+   "title": "Zarya/Quotes",
+   "timestamp": "2026-11-25T23:25:47Z",
+   "records": 34
+  },
+  {
+   "title": "Hudson/Quotes",
+   "timestamp": "2026-12-06T13:07:59Z",
+   "records": 0
+  },
+  {
+   "title": "Anran/Quotes",
+   "timestamp": "2026-11-25T22:59:44Z",
+   "records": 13
+  },
+  {
+   "title": "Ashe/Quotes",
+   "timestamp": "2026-12-08T03:20:41Z",
+   "records": 42
+  },
+  {
+   "title": "Bastion/Quotes",
+   "timestamp": "2026-11-26T13:29:12Z",
+   "records": 28
+  },
+  {
+   "title": "Cassidy/Quotes",
+   "timestamp": "2026-11-25T23:00:14Z",
+   "records": 43
+  },
+  {
+   "title": "Echo/Quotes",
+   "timestamp": "2026-12-08T03:39:03Z",
+   "records": 34
+  },
+  {
+   "title": "Emre/Quotes",
+   "timestamp": "2026-11-25T23:02:50Z",
+   "records": 15
+  },
+  {
+   "title": "Freja/Quotes",
+   "timestamp": "2026-11-25T23:03:00Z",
+   "records": 15
+  },
+  {
+   "title": "Genji/Quotes",
+   "timestamp": "2026-12-06T12:08:24Z",
+   "records": 52
+  },
+  {
+   "title": "Hanzo/Quotes",
+   "timestamp": "2026-12-06T13:02:25Z",
+   "records": 48
+  },
+  {
+   "title": "Junkrat/Quotes",
+   "timestamp": "2026-11-28T01:51:48Z",
+   "records": 43
+  },
+  {
+   "title": "Mei/Quotes",
+   "timestamp": "2026-11-26T13:30:41Z",
+   "records": 41
+  },
+  {
+   "title": "Pharah/Quotes",
+   "timestamp": "2026-11-25T23:16:55Z",
+   "records": 38
+  },
+  {
+   "title": "Reaper/Quotes",
+   "timestamp": "2026-11-25T23:17:46Z",
+   "records": 52
+  },
+  {
+   "title": "Shion/Quotes",
+   "timestamp": "2026-12-06T10:14:21Z",
+   "records": 18
+  },
+  {
+   "title": "Sierra/Quotes",
+   "timestamp": "2026-11-25T23:19:25Z",
+   "records": 14
+  },
+  {
+   "title": "Sojourn/Quotes",
+   "timestamp": "2026-11-25T23:20:17Z",
+   "records": 29
+  },
+  {
+   "title": "Soldier: 76/Quotes",
+   "timestamp": "2026-11-25T23:20:54Z",
+   "records": 37
+  },
+  {
+   "title": "Symmetra/Quotes",
+   "timestamp": "2026-11-25T23:21:43Z",
+   "records": 41
+  },
+  {
+   "title": "Torbjörn/Quotes",
+   "timestamp": "2026-11-25T23:05:42Z",
+   "records": 41
+  },
+  {
+   "title": "Tracer/Quotes",
+   "timestamp": "2026-11-25T23:23:14Z",
+   "records": 35
+  },
+  {
+   "title": "Vendetta/Quotes",
+   "timestamp": "2026-11-25T23:23:36Z",
+   "records": 14
+  },
+  {
+   "title": "Venture/Quotes",
+   "timestamp": "2026-11-25T23:24:00Z",
+   "records": 23
+  },
+  {
+   "title": "Widowmaker/Quotes",
+   "timestamp": "2026-12-06T11:02:28Z",
+   "records": 54
+  },
+  {
+   "title": "Ana/Quotes",
+   "timestamp": "2026-12-06T02:23:52Z",
+   "records": 41
+  },
+  {
+   "title": "Baptiste/Quotes",
+   "timestamp": "2026-11-25T23:00:42Z",
+   "records": 44
+  },
+  {
+   "title": "Brigitte/Quotes",
+   "timestamp": "2026-11-25T23:00:34Z",
+   "records": 39
+  },
+  {
+   "title": "Doctrine/Quotes",
+   "timestamp": "2026-11-30T14:03:51Z",
+   "records": 18
+  },
+  {
+   "title": "Illari/Quotes",
+   "timestamp": "2026-11-25T23:04:20Z",
+   "records": 17
+  },
+  {
+   "title": "Jetpack Cat/Quotes",
+   "timestamp": "2026-12-06T16:21:54Z",
+   "records": 12
+  },
+  {
+   "title": "Juno/Quotes",
+   "timestamp": "2026-12-06T13:06:20Z",
+   "records": 27
+  },
+  {
+   "title": "Kiriko/Quotes",
+   "timestamp": "2026-11-25T23:06:17Z",
+   "records": 42
+  },
+  {
+   "title": "Lifeweaver/Quotes",
+   "timestamp": "2026-11-25T23:06:33Z",
+   "records": 22
+  },
+  {
+   "title": "Lúcio/Quotes",
+   "timestamp": "2026-11-25T23:05:29Z",
+   "records": 44
+  },
+  {
+   "title": "Mercy/Quotes",
+   "timestamp": "2026-11-25T23:15:44Z",
+   "records": 42
+  },
+  {
+   "title": "Mizuki/Quotes",
+   "timestamp": "2026-10-25T12:13:39Z",
+   "records": 15
+  },
+  {
+   "title": "Moira/Quotes",
+   "timestamp": "2026-11-25T23:16:11Z",
+   "records": 49
+  },
+  {
+   "title": "Sombra/Quotes",
+   "timestamp": "2026-11-25T23:21:16Z",
+   "records": 45
+  },
+  {
+   "title": "Wuyang/Quotes",
+   "timestamp": "2026-11-28T09:09:51Z",
+   "records": 20
+  },
+  {
+   "title": "Zenyatta/Quotes",
+   "timestamp": "2026-11-25T23:26:09Z",
+   "records": 49
+  },
+  {
    "title": "Template:Overwatch Esports Player Icons",
-   "timestamp": "2026-09-17T03:34:00Z",
-   "records": 193
+   "timestamp": "2026-12-06T16:35:13Z",
+   "records": 194
   },
   {
    "title": "Template:OWCS Skins",
@@ -2039,299 +2359,14 @@
    "records": 41
   },
   {
-   "title": "Template:Legendary OWL Skins",
-   "timestamp": "2024-06-02T02:12:13Z",
-   "records": 34
-  },
-  {
-   "title": "D.Mon/Quotes",
-   "timestamp": "2026-11-05T04:45:25Z",
-   "records": 17
-  },
-  {
-   "title": "D.Va/Quotes",
-   "timestamp": "2026-11-05T13:46:12Z",
-   "records": 45
-  },
-  {
-   "title": "Domina/Quotes",
-   "timestamp": "2026-11-05T07:39:59Z",
-   "records": 16
-  },
-  {
-   "title": "Doomfist/Quotes",
-   "timestamp": "2026-11-05T10:49:59Z",
-   "records": 44
-  },
-  {
-   "title": "Hazard/Quotes",
-   "timestamp": "2026-11-05T07:54:02Z",
-   "records": 15
-  },
-  {
-   "title": "Junker Queen/Quotes",
-   "timestamp": "2026-11-05T11:33:07Z",
-   "records": 25
-  },
-  {
-   "title": "Mauga/Quotes",
-   "timestamp": "2026-11-05T11:40:16Z",
-   "records": 21
-  },
-  {
-   "title": "Orisa/Quotes",
-   "timestamp": "2026-11-05T10:54:07Z",
-   "records": 45
-  },
-  {
-   "title": "Ramattra/Quotes",
-   "timestamp": "2026-10-23T12:39:24Z",
-   "records": 36
-  },
-  {
-   "title": "Reinhardt/Quotes",
-   "timestamp": "2026-11-02T10:25:25Z",
-   "records": 46
-  },
-  {
-   "title": "Roadhog/Quotes",
-   "timestamp": "2026-11-05T09:51:27Z",
-   "records": 42
-  },
-  {
-   "title": "Sigma/Quotes",
-   "timestamp": "2026-10-08T13:35:43Z",
-   "records": 43
-  },
-  {
-   "title": "Winston/Quotes",
-   "timestamp": "2026-11-05T11:33:41Z",
-   "records": 39
-  },
-  {
-   "title": "Wrecking Ball/Quotes",
-   "timestamp": "2026-11-05T04:50:08Z",
-   "records": 38
-  },
-  {
-   "title": "Zarya/Quotes",
-   "timestamp": "2026-10-15T16:46:32Z",
-   "records": 34
-  },
-  {
-   "title": "Anran/Quotes",
-   "timestamp": "2026-10-19T22:19:48Z",
-   "records": 13
-  },
-  {
-   "title": "Ashe/Quotes",
-   "timestamp": "2026-10-19T19:14:35Z",
-   "records": 42
-  },
-  {
-   "title": "Bastion/Quotes",
-   "timestamp": "2026-10-25T00:35:34Z",
-   "records": 28
-  },
-  {
-   "title": "Cassidy/Quotes",
-   "timestamp": "2026-10-22T01:20:24Z",
-   "records": 43
-  },
-  {
-   "title": "Echo/Quotes",
-   "timestamp": "2026-11-03T05:20:32Z",
-   "records": 34
-  },
-  {
-   "title": "Emre/Quotes",
-   "timestamp": "2026-10-15T04:14:43Z",
-   "records": 15
-  },
-  {
-   "title": "Freja/Quotes",
-   "timestamp": "2026-10-23T03:59:07Z",
-   "records": 15
-  },
-  {
-   "title": "Genji/Quotes",
-   "timestamp": "2026-11-04T03:47:25Z",
-   "records": 52
-  },
-  {
-   "title": "Hanzo/Quotes",
-   "timestamp": "2026-10-12T02:12:55Z",
-   "records": 48
-  },
-  {
-   "title": "Junkrat/Quotes",
-   "timestamp": "2026-10-26T04:39:43Z",
-   "records": 43
-  },
-  {
-   "title": "Mei/Quotes",
-   "timestamp": "2026-10-10T10:00:27Z",
-   "records": 41
-  },
-  {
-   "title": "Pharah/Quotes",
-   "timestamp": "2026-10-13T02:12:50Z",
-   "records": 38
-  },
-  {
-   "title": "Reaper/Quotes",
-   "timestamp": "2026-10-18T07:21:36Z",
-   "records": 52
-  },
-  {
-   "title": "Sierra/Quotes",
-   "timestamp": "2026-11-04T03:55:46Z",
-   "records": 14
-  },
-  {
-   "title": "Shion/Quotes",
-   "timestamp": "2026-10-19T19:05:28Z",
-   "records": 18
-  },
-  {
-   "title": "Sojourn/Quotes",
-   "timestamp": "2026-11-05T10:53:19Z",
-   "records": 29
-  },
-  {
-   "title": "Soldier: 76/Quotes",
-   "timestamp": "2026-11-05T07:57:55Z",
-   "records": 37
-  },
-  {
-   "title": "Symmetra/Quotes",
-   "timestamp": "2026-08-28T09:09:11Z",
-   "records": 41
-  },
-  {
-   "title": "Torbjörn/Quotes",
-   "timestamp": "2026-10-14T18:05:00Z",
-   "records": 41
-  },
-  {
-   "title": "Tracer/Quotes",
-   "timestamp": "2026-11-04T03:58:25Z",
-   "records": 35
-  },
-  {
-   "title": "Vendetta/Quotes",
-   "timestamp": "2026-11-05T11:39:26Z",
-   "records": 13
-  },
-  {
-   "title": "Venture/Quotes",
-   "timestamp": "2026-10-18T06:29:16Z",
-   "records": 23
-  },
-  {
-   "title": "Widowmaker/Quotes",
-   "timestamp": "2026-11-05T13:36:23Z",
-   "records": 54
-  },
-  {
-   "title": "Doctrine/Quotes",
-   "timestamp": "2026-11-05T10:51:35Z",
-   "records": 17
-  },
-  {
-   "title": "Ana/Quotes",
-   "timestamp": "2026-11-05T07:55:32Z",
-   "records": 41
-  },
-  {
-   "title": "Baptiste/Quotes",
-   "timestamp": "2026-08-29T00:30:35Z",
-   "records": 44
-  },
-  {
-   "title": "Brigitte/Quotes",
-   "timestamp": "2026-10-19T08:44:17Z",
-   "records": 39
-  },
-  {
-   "title": "Illari/Quotes",
-   "timestamp": "2026-11-02T20:15:01Z",
-   "records": 17
-  },
-  {
-   "title": "Jetpack Cat/Quotes",
-   "timestamp": "2026-10-19T23:07:45Z",
-   "records": 12
-  },
-  {
-   "title": "Juno/Quotes",
-   "timestamp": "2026-11-04T14:32:15Z",
-   "records": 27
-  },
-  {
-   "title": "Kiriko/Quotes",
-   "timestamp": "2026-09-21T17:40:33Z",
-   "records": 42
-  },
-  {
-   "title": "Lifeweaver/Quotes",
-   "timestamp": "2026-08-27T05:16:21Z",
-   "records": 22
-  },
-  {
-   "title": "Lúcio/Quotes",
-   "timestamp": "2026-11-04T03:54:00Z",
-   "records": 44
-  },
-  {
-   "title": "Mercy/Quotes",
-   "timestamp": "2026-10-14T02:06:01Z",
-   "records": 42
-  },
-  {
-   "title": "Mizuki/Quotes",
-   "timestamp": "2026-10-25T12:13:39Z",
-   "records": 15
-  },
-  {
-   "title": "Moira/Quotes",
-   "timestamp": "2026-10-19T19:13:52Z",
-   "records": 49
-  },
-  {
-   "title": "Sombra/Quotes",
-   "timestamp": "2026-11-05T10:55:24Z",
-   "records": 45
-  },
-  {
-   "title": "Wuyang/Quotes",
-   "timestamp": "2026-10-31T08:32:10Z",
-   "records": 20
-  },
-  {
-   "title": "Zenyatta/Quotes",
-   "timestamp": "2026-10-20T02:14:43Z",
-   "records": 49
-  },
-  {
-   "title": "List of previous Battle Passes/2022-2026",
-   "timestamp": "2026-09-23T13:50:45Z",
-   "records": 2001
-  },
-  {
-   "title": "List of previous Battle Passes/2026",
-   "timestamp": "2026-10-13T11:45:20Z",
-   "records": 376
-  },
-  {
-   "title": "Season/2022-2026",
-   "timestamp": "2026-11-02T19:04:45Z",
-   "records": 20
-  },
-  {
    "title": "Template:OWWC Skins",
    "timestamp": "2025-02-26T18:13:00Z",
    "records": 76
+  },
+  {
+   "title": "Template:Legendary OWL Skins",
+   "timestamp": "2024-06-02T02:12:13Z",
+   "records": 34
   }
  ],
  "unusedPages": [
@@ -2346,11 +2381,6 @@
   "Mythic Shop",
   "Mythic Prisms",
   "Season",
-  "Loot Box",
-  "Shop",
-  "Twitch Drops",
-  "Limited-time event",
-  "Overwatch Coins",
   "Template:Navbox",
   "Template:Clear",
   "Template:Show",
@@ -2399,15 +2429,26 @@
   "Template:Achievements",
   "Template:Emote",
   "Template:Victory Pose",
-  "Template:Voice Lines",
-  "Template:Intros Icon",
   "Module:Color/heroes",
+  "Template:Icon",
+  "Template:Spray",
+  "Template:Highlight Intro",
+  "Template:Sentinel",
+  "Template:IsNum",
+  "Template:Currency",
+  "Template:Skin",
+  "Template:Voice Line",
+  "Template:Cosmetic",
+  "Template:QuantityIcon",
   "Template:Stadium",
   "Template:Battle Pass",
   "Template:Locked",
   "Template:Bits",
   "Template:OWLSkinsHero",
+  "Template:Overwatch League Icon",
+  "Template:OWL Icon",
   "Template:OWLSkinsHero2",
+  "Template:Weapon Skin",
   "Template:Rammatra Sprays",
   "Template:Mastery Icon",
   "Template:OWLSkinsHero/sandbox",
@@ -2427,12 +2468,22 @@
   "Template:Hero count",
   "Module:Hero count",
   "Template:Legacy Competitive Points",
+  "Template:Legacy Weapon Points",
+  "Template:XP",
+  "Template:Battle Pass Experience",
+  "Template:XP Boost",
   "Template:Upcoming",
   "Template:SeasonTabs",
-  "Template:OngoingLore",
-  "Template:ESports skins table header",
-  "Template:Quote",
-  "Template:EventNav",
+  "Loot Box",
+  "Shop",
+  "Twitch Drops",
+  "Overwatch Esports Skins",
+  "OWL Skins (Overwatch 1)",
+  "OWL Skins (Overwatch 2)",
+  "Limited-time event",
+  "Seasonal events",
+  "List of Limited-Time Events/Overwatch",
+  "Overwatch Coins",
   "Credits",
   "Competitive Points",
   "Challenges",
@@ -2444,6 +2495,14 @@
   "Overwatch Anniversary",
   "Archives",
   "Stadium",
+  "Template:OngoingLore",
+  "Template:ESports skins table header",
+  "Template:Quote",
+  "Template:Liquipedia",
+  "Template:EventNav",
+  "Template:Al",
+  "Template:Ability link",
+  "Module:Ability link",
   "Template:Rank",
   "Template:Tt",
   "Template:Tooltip",
@@ -2453,6 +2512,8 @@
   "Template:ChallengeTableRow",
   "List of event challenges",
   "Template:ChallengeTable",
+  "Template:Battle Pass XP",
+  "Template:Loot Box",
   "Template:Hatnote",
   "Template:DevComment",
   "Template:Yesno",
@@ -2461,10 +2522,7 @@
   "Template:ParseAbilityValue",
   "Template:Ability details/Data row",
   "Template:Ability Power",
-  "Template:Al",
   "Template:Sl",
-  "Template:Ability link",
-  "Module:Ability link",
   "Template:MapTypeIcon",
   "Bucket:Stadiumabilities",
   "Template:Stadium link",
@@ -2484,15 +2542,11 @@
   "Template:StoreStadiumAbilities",
   "Stadium/Items",
   "Template:Stadium Cash",
+  "Template:Hero name",
   "Template:Audio",
   "Template:QuoteTranslation",
   "Template:Quote status",
   "Template:Reflist",
-  "Template:Stub",
-  "Seasonal events",
-  "List of Limited-Time Events/Overwatch",
-  "Overwatch Esports Skins",
-  "OWL Skins (Overwatch 1)",
-  "OWL Skins (Overwatch 2)"
+  "Template:Stub"
  ]
 }

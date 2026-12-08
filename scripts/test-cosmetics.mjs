@@ -1987,6 +1987,14 @@ Mythic Tiers`, 'Battle Pass');
   assert.equal(rules.sources[0].title, 'Battle Pass');
   assert.equal(wiki.parseUnvaultRules('== Unvaulted Battle Passes ==\nComing later.', 'Battle Pass'), null);
   assert.equal(wiki.parseUnvaultRules('nothing here', 'Battle Pass'), null);
+  // The heading and wording the wiki has used since December 3, 2026.
+  const renamed = wiki.parseUnvaultRules(`== Unvaulted Passes ==
+'''Unvaulted Passes''' were introduced in [[Season/2026#Chapter 5: A Grim Doctrine|Reign of Talon Season 5]], allowing players to progress through previously uncompleted Battle Passes. Previous Battle Passes cost {{Coins|1000|y}} and are made permanently available. {{rl|mythic|Mythic}} Skins, {{Mythic Prisms|y}}, {{Coins|y}}, [[Player Titles]], and {{XP Boost}}s are not included in Unvaulted Passes.
+
+==References==`, 'Battle Pass');
+  assert.equal(renamed.coins, 1000);
+  assert.equal(renamed.since, '2026-s5');
+  assert.deepEqual(renamed.excludes, ['Mythic skins', 'Mythic Prisms', 'Overwatch Coins', 'Player titles', 'XP boosts']);
 });
 
 await test('wiki pictures: videos show a frame, shop art comes first, and a season without shop art uses its own', async () => {
@@ -2366,6 +2374,14 @@ await test('wiki and shop records join into one cosmetic, with both sources', as
   const wargod = mythics.find((item) => item.name === 'A-7000 Wargod');
   assert.equal(wargod.cosmeticId, 'skin.ana.a-7000-wargod');
   assert.equal(shardFor('skin.ana.a-7000-wargod').mythic, wargod.id);
+  // A wiki row with the wrong name is hidden by its mythic id, and a missing season is set the same way.
+  write('corrections.json', { hide: [wargod.id], set: {} });
+  await buildCatalog({ now: new Date('2026-11-11T00:00:00Z') });
+  assert.ok(!readOut('mythics.json').some((item) => item.id === wargod.id));
+  write('corrections.json', { hide: [], set: { [wargod.id]: { season: '2026-s6' } } });
+  await buildCatalog({ now: new Date('2026-11-11T00:00:00Z') });
+  assert.equal(readOut('mythics.json').find((item) => item.id === wargod.id).season, '2026-s6');
+  rmSync(path.join(dataDir, 'corrections.json'));
   write('config.json', { wikiImages: true });
   await buildCatalog({ now: new Date('2026-11-11T00:00:00Z') });
   assert.equal(shardFor('skin.ana.garnet').image, 'https://overwatch.weirdgloop.org/images/Ana_Skin_Garnet.png');

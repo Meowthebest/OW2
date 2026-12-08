@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-s1",
-  "label": "2026: Season 1",
-  "era": "reign-of-talon",
-  "number": 1,
-  "start": "2026-02-10",
-  "end": "2026-04-14",
-  "title": "Conquest",
-  "file": "Reign of Talon Roadmap.jpg"
- },
- {
-  "id": "2026-s2",
-  "label": "2026: Season 2",
-  "era": "reign-of-talon",
-  "number": 2,
-  "start": "2026-04-14",
-  "end": "2026-06-16",
-  "title": "Summit",
-  "file": "Season 2 Summit Roadmap.jpg"
- },
- {
-  "id": "2026-s3",
-  "label": "2026: Season 3",
-  "era": "reign-of-talon",
-  "number": 3,
-  "start": "2026-06-16",
-  "end": "2026-08-11",
-  "title": "Into the Tiger's Den",
-  "file": "Season 3 Into the Tiger's Den Roadmap.png"
- },
- {
-  "id": "2026-s4",
-  "label": "2026: Season 4",
-  "era": "reign-of-talon",
-  "number": 4,
-  "start": "2026-08-11",
-  "end": "2026-10-06",
-  "title": "Heroes of Busan",
-  "file": "Season 4 Heroes of Busan Roadmap.jpeg"
- },
- {
-  "id": "2026-s5",
-  "label": "2026: Season 5",
-  "era": "reign-of-talon",
-  "number": 5,
-  "start": "2026-10-06",
-  "end": "2026-12-08",
-  "title": "A Grim Doctrine",
-  "file": "Season 5 A Grim Doctrine Roadmap.png"
- },
- {
   "id": "ow2-s1",
   "label": "Season 1",
   "era": "overwatch-2",
@@ -247,6 +197,66 @@
   "start": "2025-12-09",
   "end": "2026-02-10",
   "title": "Vendetta",
+  "file": null
+ },
+ {
+  "id": "2026-s1",
+  "label": "2026: Season 1",
+  "era": "reign-of-talon",
+  "number": 1,
+  "start": "2026-02-10",
+  "end": "2026-04-14",
+  "title": "Conquest",
+  "file": "Reign of Talon Roadmap.jpg"
+ },
+ {
+  "id": "2026-s2",
+  "label": "2026: Season 2",
+  "era": "reign-of-talon",
+  "number": 2,
+  "start": "2026-04-14",
+  "end": "2026-06-16",
+  "title": "Summit",
+  "file": "Season 2 Summit Roadmap.jpg"
+ },
+ {
+  "id": "2026-s3",
+  "label": "2026: Season 3",
+  "era": "reign-of-talon",
+  "number": 3,
+  "start": "2026-06-16",
+  "end": "2026-08-11",
+  "title": "Into the Tiger's Den",
+  "file": "Season 3 Into the Tiger's Den Roadmap.png"
+ },
+ {
+  "id": "2026-s4",
+  "label": "2026: Season 4",
+  "era": "reign-of-talon",
+  "number": 4,
+  "start": "2026-08-11",
+  "end": "2026-10-06",
+  "title": "Heroes of Busan",
+  "file": "Season 4 Heroes of Busan Roadmap.jpeg"
+ },
+ {
+  "id": "2026-s5",
+  "label": "2026: Season 5",
+  "era": "reign-of-talon",
+  "number": 5,
+  "start": "2026-10-06",
+  "end": "2026-12-08",
+  "title": "A Grim Doctrine",
+  "file": "Season 5 A Grim Doctrine Roadmap.png"
+ },
+ {
+  "id": "2026-s6",
+  "label": "2026: Season 6",
+  "era": "reign-of-talon",
+  "number": 6,
+  "start": "2026-12-08",
+  "end": "2027-02-16",
+  "title": "Chasing Shadows",
   "file": null
  }
 ]

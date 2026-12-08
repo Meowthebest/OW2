@@ -662,6 +662,13 @@ export async function buildCatalog({ dryRun = false, now = new Date(), outDir = 
     mythics.push({ id, cosmeticId: row.id, name: row.name, kind: row.type === 'weapon-skin' ? 'weapon' : 'skin', hero: row.hero, season: row.season, image: row.image, options: [], prisms: row.prices.find((price) => price.currency === 'prisms')?.amount ?? null, note: null, sources: details.get(row.id).sources });
     details.get(row.id).mythic = id;
   }
+  // Corrections reach mythics too, by their own ids, for a row the wiki got wrong. Those ids never start with a
+  // cosmetic type, so they can't clash with cosmetic ids in the same lists.
+  const hiddenMythics = new Set(inputs.corrections.hide ?? []);
+  for (let index = mythics.length - 1; index >= 0; index -= 1) {
+    if (hiddenMythics.has(mythics[index].id)) mythics.splice(index, 1);
+  }
+  for (const item of mythics) Object.assign(item, inputs.corrections.set?.[item.id] ?? {});
 
   // What a past pass leaves out when it's bought later, in the words the rules give.
   const left = inputs.wikiPassRules?.excludes ?? [];

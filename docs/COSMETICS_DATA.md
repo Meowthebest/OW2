@@ -187,6 +187,7 @@ There's no admin web page. Admin access is write access to the repository.
 | Rename a cosmetic | `corrections.json`: `"rename": { "old.id": "new.id" }` |
 | Fix a field | `corrections.json`: `"set": { "skin.ana.citrine": { "rarity": "rare" } }` |
 | Hide a bad record | `corrections.json`: `"hide": ["skin.ana.wrong"]` |
+| Fix or hide a mythic the wiki got wrong | The same `hide` and `set`, with the mythic's own id, such as `"zarya-treblemaker-weapon"` |
 | Join two spellings of one shop listing | `corrections.json`: `"listingNames": { "Wrong Name": "Right Name" }` |
 | Check everything, offline | `npm run check:cosmetics` |
 | See the import log | `node scripts/cosmetics/cli.mjs log` |
