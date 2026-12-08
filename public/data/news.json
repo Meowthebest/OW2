@@ -1,8 +1,16 @@
 {
  "schema": 1,
  "source": "https://overwatch.blizzard.com/en-us/news/",
- "updatedAt": "2026-11-10T23:33:28.789Z",
+ "updatedAt": "2026-12-08T02:19:39.792Z",
  "articles": [
+  {
+   "id": "24316571",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows/",
+   "title": "Crack the Case in Overwatch Season 6: Chasing Shadows",
+   "description": "Hit the snowy streets with a Damaging new detective and discover a season of mysteries when Season 6 launches on December 8!",
+   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/nz/NZG6YQ7P5L501796067746451.png",
+   "publishedAt": "2026-12-07T19:10:01.000Z"
+  },
   {
    "id": "24316733",
    "url": "https://overwatch.blizzard.com/en-us/news/24316733/directors-take-5v5-and-6v6-better-together/",
@@ -106,6 +114,14 @@
    "description": "Summer Games return, Quick Play Hacked experiments begin, plus Mythic Mauga forges a world full of sizzling rewards and more!",
    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ch/CHSG4BLKLEVX1784048463424.png",
    "publishedAt": "2026-07-14T18:00:00.000Z"
+  },
+  {
+   "id": "24266876",
+   "url": "https://overwatch.blizzard.com/en-us/news/24266876/answer-the-call-overwatch-heroes-join-the-showdown-in-fortnites-act-iii/",
+   "title": "Answer the Call: Overwatch Heroes Join the Showdown in Fortnite’s Act III!",
+   "description": "Overwatch drops into Fortnite to reshape the Battle Royale Island.",
+   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/h5/H5L4382T0LRV1778618038253.jpg",
+   "publishedAt": "2026-05-14T18:00:00.000Z"
   },
   {
    "id": "24266875",
