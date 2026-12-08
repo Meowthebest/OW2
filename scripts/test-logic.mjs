@@ -84,14 +84,15 @@ const seats = (...roles) => roles.map((role, slot) => ({ slot, role, previousId:
 const lineupBase = { roles: [...ROLES], excluded: [], noRepeats: false, used: [] };
 
 // Roster
-await test('roster matches the official Season 5 counts', () => {
-  assert.equal(HEROES.length, 54);
+await test('roster matches the official Season 6 counts', () => {
+  assert.equal(HEROES.length, 55);
   assert.equal(HEROES.filter((hero) => hero.role === 'tank').length, 15);
-  assert.equal(HEROES.filter((hero) => hero.role === 'damage').length, 23);
+  assert.equal(HEROES.filter((hero) => hero.role === 'damage').length, 24);
   assert.equal(HEROES.filter((hero) => hero.role === 'support').length, 16);
   assert.equal(HERO_BY_ID.sombra.role, 'support');
-  assert.ok(HERO_BY_ID.dmon && HERO_BY_ID.doctrine);
-  assert.equal(new Set(HEROES.map((hero) => hero.id)).size, 54);
+  assert.ok(HERO_BY_ID.dmon && HERO_BY_ID.doctrine && HERO_BY_ID.hudson);
+  assert.deepEqual(HEROES.filter((hero) => hero.isNew).map((hero) => hero.id), ['hudson']);
+  assert.equal(new Set(HEROES.map((hero) => hero.id)).size, 55);
 });
 
 // Randomizer

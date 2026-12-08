@@ -335,6 +335,25 @@
       "Explosive Impalements"
     ]
   },
+  "hudson": {
+    "weapons": [
+      "Interrogator"
+    ],
+    "ultimates": [
+      "Lights Out"
+    ],
+    "passives": [
+      "Stakeout"
+    ],
+    "minorPerks": [
+      "Storm Protection",
+      "Wiretap"
+    ],
+    "majorPerks": [
+      "Static Recharge",
+      "Knockout"
+    ]
+  },
   "illari": {
     "weapons": [
       "Solar Rifle"
@@ -921,12 +940,12 @@
     ],
     "passives": [],
     "minorPerks": [
-      "Steamroller",
+      "Pack Rat",
       "Multi-Ball"
     ],
     "majorPerks": [
       "Hang Time",
-      "Adaptive Barrier"
+      "Steamroller"
     ]
   },
   "wuyang": {

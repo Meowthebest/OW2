@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/",
- "lastCheckedAt": "2026-12-08T19:42:23.325Z",
+ "lastCheckedAt": "2026-12-08T19:52:09.288Z",
  "lastChangedAt": "2026-12-08T19:42:21.335Z",
  "seasons": [
   {
@@ -71,7 +71,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-12-08T19:36:02.489Z",
-   "lastVerifiedAt": "2026-12-08T19:42:23.325Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": [
     {
      "detectedAt": "2026-12-08T19:42:21.335Z",
@@ -117,7 +117,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-12-04T00:17:14.440Z",
-   "lastVerifiedAt": "2026-12-08T19:42:23.325Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -155,7 +155,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-16T22:01:45.879Z",
-   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -193,7 +193,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-06T00:17:13.799Z",
-   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -231,7 +231,7 @@
     "bugFixes": 12
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-12-08T19:36:02.489Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -269,7 +269,7 @@
     "bugFixes": 2
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-30T00:17:14.322Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -307,7 +307,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-30T00:17:14.322Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -345,7 +345,7 @@
     "bugFixes": 18
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-30T00:17:14.322Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -383,7 +383,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -421,7 +421,7 @@
     "bugFixes": 1
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -459,7 +459,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -497,7 +497,7 @@
     "bugFixes": 11
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -535,7 +535,7 @@
     "bugFixes": 1
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -573,7 +573,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -611,7 +611,7 @@
     "bugFixes": 5
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -649,7 +649,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -687,7 +687,7 @@
     "bugFixes": 16
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -725,7 +725,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -763,7 +763,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -801,7 +801,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -839,7 +839,7 @@
     "bugFixes": 14
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -877,7 +877,7 @@
     "bugFixes": 1
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -915,7 +915,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -953,7 +953,7 @@
     "bugFixes": 6
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -991,7 +991,7 @@
     "bugFixes": 20
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1029,7 +1029,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1067,7 +1067,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1105,7 +1105,7 @@
     "bugFixes": 13
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1143,7 +1143,7 @@
     "bugFixes": 33
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1181,7 +1181,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1219,7 +1219,7 @@
     "bugFixes": 2
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1257,7 +1257,7 @@
     "bugFixes": 6
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1295,7 +1295,7 @@
     "bugFixes": 16
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1333,7 +1333,7 @@
     "bugFixes": 2
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1371,7 +1371,7 @@
     "bugFixes": 15
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1409,7 +1409,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1447,7 +1447,7 @@
     "bugFixes": 20
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1485,7 +1485,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1523,7 +1523,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1561,7 +1561,7 @@
     "bugFixes": 2
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1599,7 +1599,7 @@
     "bugFixes": 13
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1637,7 +1637,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1675,7 +1675,7 @@
     "bugFixes": 13
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1713,7 +1713,7 @@
     "bugFixes": 7
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1751,7 +1751,7 @@
     "bugFixes": 2
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   },
   {
@@ -1789,7 +1789,7 @@
     "bugFixes": 13
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-11-04T10:28:38.447Z",
+   "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
    "revisions": []
   }
  ]

@@ -29,8 +29,8 @@ export interface Hero {
   isNew?: boolean;
 }
 
-export const ROSTER_SEASON = 'Season 5';
-export const ROSTER_CHECKED = '2026-11-04';
+export const ROSTER_SEASON = 'Season 6';
+export const ROSTER_CHECKED = '2026-12-08';
 
 export const ROLES: Role[] = ['tank', 'damage', 'support'];
 
@@ -72,6 +72,7 @@ export const HEROES: Hero[] = [
   { id: 'zarya', name: 'Zarya', role: 'tank', subRole: 'bruiser', base: 'Watchpoint: Gibraltar', summary: 'Bubble yourself and your allies to soak damage, then burn it back through a beam that keeps getting stronger.', abilities: ['Particle Cannon', 'Particle Barrier', 'Projected Barrier', 'Graviton Surge'], stadium: true },
 
   // Damage
+  { id: 'hudson', name: 'Hudson', role: 'damage', subRole: 'specialist', base: 'New York, New York', summary: 'An omnic private eye who swings in on a grappling hand, blocks fire with his umbrella, and plunges foes into darkness.', abilities: ['Interrogator', 'Stakeout', 'Weatherproof', 'Roughhouse', 'High Line', 'Lights Out'], isNew: true },
   { id: 'anran', name: 'Anran', role: 'damage', subRole: 'flanker', base: 'Watchpoint: Gibraltar', summary: 'Dash in with twin fans, set targets alight, and rise from the ashes when a fight goes wrong.', abilities: ['Zhuque Fans', 'Fan the Flames', 'Dancing Blaze', 'Inferno Rush', 'Vermillion Ascent'] },
   { id: 'ashe', name: 'Ashe', role: 'damage', subRole: 'sharpshooter', base: 'Deadlock Gorge, Arizona', summary: 'Line up rifle shots from long range, light Dynamite for extra burn, and send in B.O.B. to clean up.', abilities: ['The Viper', 'Coach Gun', 'Dynamite', 'B.O.B.'], stadium: true },
   { id: 'bastion', name: 'Bastion', role: 'damage', subRole: 'specialist', base: 'Gothenburg, Sweden', summary: 'A curious robot that reconfigures into a walking turret and shreds whatever stands in front of it.', abilities: ['Configuration: Recon', 'Configuration: Assault', 'A-36 Tactical Grenade', 'Configuration: Artillery'] },
@@ -97,10 +98,10 @@ export const HEROES: Hero[] = [
   { id: 'widowmaker', name: 'Widowmaker', role: 'damage', subRole: 'sharpshooter', base: 'Annecy, France', summary: 'Grapple to a perch, scope in, and end the fight before it starts with a single perfect shot.', abilities: ['Widow\'s Kiss', 'Grappling Hook', 'Venom Mine', 'Infra-Sight'] },
 
   // Support
-  { id: 'doctrine', name: 'Doctrine', role: 'support', subRole: 'survivor', base: 'Watchpoint: Grímsvötn', summary: 'A cyberneticist turned villain who infuses his next ability and sends life-draining drones through the fight.', abilities: ['Eternal Scepter', 'Infuse', 'Invigorating Drones', 'Shrouded Momentum', 'Deliverance'], isNew: true },
   { id: 'ana', name: 'Ana', role: 'support', subRole: 'tactician', base: 'Cairo, Egypt', summary: 'Heal from across the map, put the biggest threat to sleep, and Nano Boost an ally to swing the fight.', abilities: ['Biotic Rifle', 'Sleep Dart', 'Biotic Grenade', 'Nano Boost'], stadium: true },
   { id: 'baptiste', name: 'Baptiste', role: 'support', subRole: 'tactician', base: 'Watchpoint: Gibraltar', summary: 'A combat medic who bursts allies back to health, denies a wipe with Immortality Field, and amps every shot.', abilities: ['Biotic Launcher', 'Regenerative Burst', 'Immortality Field', 'Amplification Matrix', 'Exo Boots'] },
   { id: 'brigitte', name: 'Brigitte', role: 'support', subRole: 'survivor', base: 'Watchpoint: Gibraltar', summary: 'A frontline bodyguard with flail and shield who throws Repair Packs and rallies the team into a brawl.', abilities: ['Rocket Flail', 'Repair Pack', 'Whip Shot', 'Barrier Shield', 'Rally'], stadium: true },
+  { id: 'doctrine', name: 'Doctrine', role: 'support', subRole: 'survivor', base: 'Watchpoint: Grímsvötn', summary: 'A cyberneticist turned villain who infuses his next ability and sends life-draining drones through the fight.', abilities: ['Eternal Scepter', 'Infuse', 'Invigorating Drones', 'Shrouded Momentum', 'Deliverance'] },
   { id: 'illari', name: 'Illari', role: 'support', subRole: 'survivor', base: 'Runasapi, Peru', summary: 'Plant a Healing Pylon, snipe with a solar rifle, and launch into the air to throw down a Captive Sun.', abilities: ['Solar Rifle', 'Healing Pylon', 'Outburst', 'Captive Sun'] },
   { id: 'jetpack-cat', name: 'Jetpack Cat', role: 'support', subRole: 'tactician', base: 'Watchpoint: Gibraltar', summary: 'A fearless feline pilot who flings healing from the air and tows teammates to safety on a Lifeline.', abilities: ['Biotic Pawjectiles', 'Frenetic Flight', 'Lifeline', 'Purr', 'Catnapper'], stadium: true },
   { id: 'juno', name: 'Juno', role: 'support', subRole: 'survivor', base: 'Watchpoint: Gibraltar', summary: 'Glide in low gravity, lock Pulsar Torpedoes onto allies, and speed the whole team through a Hyper Ring.', abilities: ['Mediblaster', 'Pulsar Torpedoes', 'Glide Boost', 'Hyper Ring', 'Orbital Ray'], stadium: true },

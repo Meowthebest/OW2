@@ -922,7 +922,7 @@
    "role": "tank",
    "scope": "standard",
    "queue": "all",
-   "kind": "perk-minor",
+   "kind": "perk-major",
    "ability": null,
    "stat": "Steamroller – Minor -> Major Perk roll impact bonus damage to Tanks",
    "categories": [
@@ -4688,7 +4688,7 @@
    "role": "tank",
    "scope": "6v6",
    "queue": "all",
-   "kind": "perk-minor",
+   "kind": "perk-major",
    "ability": null,
    "stat": "Steamroller - Minor -> Major Perk. roll impact bonus damage to Tanks",
    "categories": [
@@ -10582,7 +10582,7 @@
   }
  ],
  "firstImportedAt": "2026-12-08T19:36:02.489Z",
- "lastVerifiedAt": "2026-12-08T19:42:23.325Z",
+ "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
  "revisions": [
   {
    "detectedAt": "2026-12-08T19:42:21.335Z",

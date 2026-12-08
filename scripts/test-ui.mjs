@@ -195,7 +195,7 @@ await test('the retired game mode is gone from source, except the one storage cl
 
 await test('every hero has its image files on disk', () => {
   const ids = [...bundle.matchAll(/\{ id: "([a-z0-9-]+)", name: "/g)].map((match) => match[1]);
-  assert.equal(ids.length, 54);
+  assert.equal(ids.length, 55);
   for (const id of ids) {
     for (const file of [`portrait/${id}.webp`, `art/${id}.webp`, `art/${id}-900.webp`]) {
       assert.ok(statSync(path.join('public/heroes', file)).size > 0, file);
@@ -243,7 +243,7 @@ await test('role filter limits every roll and updates the odds', async () => {
 await test('allowed roles can combine, and the last one cannot be turned off', async () => {
   const app = boot({ storage: MOTION_OFF });
   await wait();
-  click(buttonByName(app.document, /^Damage: 23 of 23/));
+  click(buttonByName(app.document, /^Damage: 24 of 24/));
   await until(() => app.document.querySelector('.pool-meter__count strong').textContent === '31', 'pool without damage');
   click(buttonByName(app.document, /^Support: 16 of 16/));
   await until(() => app.document.querySelector('.pool-meter__count strong').textContent === '15', 'tank only');
@@ -261,7 +261,7 @@ await test('excluding heroes removes them from the draw and shows the state', as
   click(tile);
   await until(() => buttonByName(app.document, /^Ana, Support/).getAttribute('aria-pressed') === 'false', 'excluded state');
   assert.ok(buttonByName(app.document, /^Ana, Support/).classList.contains('is-excluded'));
-  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '53');
+  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '54');
   app.close();
 });
 
@@ -334,7 +334,7 @@ await test('preferences and history survive a reload, and unknown saved heroes a
 await test('corrupt saved data falls back to defaults', async () => {
   const app = boot({ storage: { 'ow2.randomizer.v1': '{not json' } });
   await wait();
-  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '54');
+  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '55');
   assert.deepEqual(app.errors, []);
   app.close();
 });
@@ -344,7 +344,7 @@ await test('reset clears filters and history, and undo restores them', async () 
   await wait();
   click(buttonByName(app.document, /Reset filters/));
   await until(() => stageName(app.document) === "Who's next?", 'reset');
-  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '54');
+  assert.equal(app.document.querySelector('.pool-meter__count strong').textContent, '55');
   assert.equal(app.document.querySelectorAll('.recent-card').length, 0);
   click(buttonByName(app.document, 'Undo'));
   await until(() => stageName(app.document) === 'Winston', 'undo');
@@ -362,7 +362,7 @@ await test('roster search ignores accents and case, and has an empty state', asy
   setInput(app.window, search, 'zzz');
   await until(() => app.document.querySelector('.roster__empty'), 'empty state');
   click(buttonByName(app.document, 'Clear search and filters'));
-  await until(() => app.document.querySelectorAll('.hero-tile').length === 54, 'all heroes back');
+  await until(() => app.document.querySelectorAll('.hero-tile').length === 55, 'all heroes back');
   app.close();
 });
 
@@ -1445,7 +1445,7 @@ await test('the homepage widget shows the recorded count, change and peak, and o
   assert.match(text, /57,111/);
   assert.ok(strip.querySelector('.pstat-spark path'), 'sparkline');
   assert.ok(app.document.querySelector('.randomizer__top'), 'the randomizer is still there');
-  assert.equal(app.document.querySelectorAll('.hero-tile').length, 54);
+  assert.equal(app.document.querySelectorAll('.hero-tile').length, 55);
 
   app.window.location.hash = strip.getAttribute('href');
   await playersReady(app);
@@ -1470,7 +1470,7 @@ await test('the widget says when figures are still collecting, and never shows a
 await test('the homepage still works when player data is missing or failing', async () => {
   const missing = boot({ storage: MOTION_OFF, api: playerApi({ 'latest.json': undefined }) });
   await until(() => /Recording has not started yet/.test(widget(missing)?.textContent ?? ''), 'not started note');
-  assert.equal(missing.document.querySelectorAll('.hero-tile').length, 54);
+  assert.equal(missing.document.querySelectorAll('.hero-tile').length, 55);
   missing.close();
 
   const failing = boot({ storage: MOTION_OFF, api: playerApi({ 'latest.json': () => jsonResponse({}, { status: 500 }) }) });
