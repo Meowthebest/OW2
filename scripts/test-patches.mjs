@@ -44,6 +44,7 @@ const {
   seriesStat,
   splitBlockTitle,
   rollupHero,
+  resultLines,
   countPatch,
   parseOfficialDocument,
   normalizePatch,
@@ -338,7 +339,7 @@ await test('bug fixes and interface lines never change a hero result', () => {
   assert.equal(rollupHero([line({ direction: 'buff' }), line({ direction: 'needs-review' })]).classification, 'buff');
 });
 
-await test('headline counts are unique heroes in standard play, with Stadium and limited modes apart', () => {
+await test('headline counts are 5v5 heroes and lines, with 6v6, Stadium and limited modes apart', () => {
   const counts = countPatch(
     [
       line({ heroId: 'a', direction: 'buff' }),
@@ -358,7 +359,8 @@ await test('headline counts are unique heroes in standard play, with Stadium and
     [counts.heroesBuffed, counts.heroesNerfed, counts.heroesMixed, counts.heroesNeutral],
     [1, 1, 1, 1],
   );
-  assert.deepEqual([counts.buffs, counts.nerfs, counts.qol, counts.sixVsSix, counts.gameplayChanges], [3, 3, 1, 1, 6]);
+  assert.deepEqual([counts.buffs, counts.nerfs, counts.qol, counts.gameplayChanges], [2, 3, 1, 5]);
+  assert.deepEqual([counts.sixVsSix, counts.sixVsSixHeroes], [1, 1]);
   assert.deepEqual([counts.stadiumHeroes, counts.stadiumChanges, counts.limitedHeroes, counts.limitedChanges], [1, 1, 1, 1]);
   assert.equal(counts.bugFixes, 4);
 });
@@ -450,7 +452,21 @@ await test('a "6v6 Hero Updates" section makes every line in it 6v6, until the n
   const patch = normalized(parseHtml(html)[0]);
   assert.deepEqual(patch.changes.map((change) => change.id.replace('2026-12-08/', '')), ['standard/mauga/incendiary-chaingun/0', '6v6/mauga/incendiary-chaingun/0', '6v6/orisa/energy-javelin/0', 'stadium/genji/deflect/0']);
   assert.equal(patch.counts.sixVsSix, 2);
+  assert.equal(patch.counts.sixVsSixHeroes, 2);
   assert.equal(patch.counts.stadiumChanges, 1);
+});
+
+await test('a hero is judged on their 5v5 lines, and 6v6 decides only for a hero with none', () => {
+  const buffed = [line({ heroId: 'a', direction: 'buff' }), line({ heroId: 'a', direction: 'nerf', scope: '6v6' })];
+  assert.equal(rollupHero(resultLines(buffed)).classification, 'buff');
+  assert.equal(rollupHero(buffed).classification, 'mixed', 'all lines together would read as mixed');
+  const sixOnly = [line({ heroId: 'b', direction: 'nerf', scope: '6v6' }), line({ heroId: 'b', direction: 'nerf', scope: '6v6' })];
+  assert.equal(rollupHero(resultLines(sixOnly)).classification, 'nerf');
+  const fixAndSix = [line({ heroId: 'c', direction: 'bugfix', kind: 'fix' }), line({ heroId: 'c', direction: 'buff', scope: '6v6' })];
+  assert.equal(rollupHero(resultLines(fixAndSix)).classification, 'buff', 'a 5v5 bug fix does not hide 6v6 changes');
+  const counts = countPatch([...buffed, ...sixOnly, ...fixAndSix], 0);
+  assert.deepEqual([counts.heroesBuffed, counts.heroesNerfed, counts.heroesMixed], [1, 0, 0], 'only heroes changed in 5v5 count');
+  assert.deepEqual([counts.sixVsSix, counts.sixVsSixHeroes], [4, 3]);
 });
 
 await test('a generic role heading does not end a limited-time mode section', () => {
@@ -916,7 +932,7 @@ await test('November 3 counts match the official notes', () => {
     [nov3.counts.heroesBuffed, nov3.counts.heroesNerfed, nov3.counts.heroesMixed, nov3.counts.heroesNeutral, nov3.counts.heroesNeedsReview],
     [9, 7, 3, 1, 0],
   );
-  assert.deepEqual([nov3.counts.buffs, nov3.counts.nerfs, nov3.counts.neutral, nov3.counts.qol, nov3.counts.sixVsSix], [19, 22, 1, 4, 1]);
+  assert.deepEqual([nov3.counts.buffs, nov3.counts.nerfs, nov3.counts.neutral, nov3.counts.qol, nov3.counts.sixVsSix], [18, 22, 1, 4, 1]);
   assert.deepEqual([nov3.counts.stadiumHeroes, nov3.counts.stadiumChanges, nov3.counts.bugFixes], [5, 7, 12]);
   assert.equal(nov3.changes.filter((change) => change.kind !== 'fix').length, 54);
   assert.equal(nov3.changes.filter((change) => change.direction === 'needs-review').length, 0);
@@ -1037,7 +1053,8 @@ await test('November 3 sorting and sections never merge Stadium with standard pl
   if (!pristine) return;
   const sorted = (sort) => cardsFor({ sort, format: '5v5' }).map((card) => card.heroName);
   assert.deepEqual(sorted('name').slice(0, 3), ['Ana', 'Anran', 'Baptiste']);
-  assert.equal(cardsFor({ sort: 'buffs' })[0].rollup.buffs, 3);
+  // Junker Queen's third buff that day was a 6v6 line, which no longer decides her 5v5 result.
+  assert.equal(cardsFor({ sort: 'buffs' })[0].rollup.buffs, 2);
   assert.equal(cardsFor({ sort: 'nerfs' })[0].heroName, 'Doctrine');
   const newest = cardsFor({}).filter((card) => card.group === 'standard').map((card) => card.role);
   assert.deepEqual([...new Set(newest)], ['tank', 'damage', 'support']);

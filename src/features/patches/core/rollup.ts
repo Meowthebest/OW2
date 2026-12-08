@@ -18,6 +18,17 @@ export interface HeroRollup {
 export const cardGroup = (change: Pick<BalanceChange, 'scope'>): CardGroup =>
   change.scope === 'stadium' ? 'stadium' : change.scope === 'limited' ? 'limited' : 'standard';
 
+/**
+ * The lines that decide a hero's result on a standard card. 6v6 lines sit on that card too, but a hero changed in
+ * 5v5 is judged on 5v5 alone, so a separate 6v6 rebalance cannot turn a 5v5 buff into a mixed result.
+ * A hero with only 6v6 changes is judged on those.
+ */
+export function resultLines(changes: BalanceChange[]): BalanceChange[] {
+  const fiveVsFive = changes.filter((change) => change.scope !== '6v6');
+  const balance = (list: BalanceChange[]) => list.some((change) => change.direction !== 'bugfix');
+  return balance(fiveVsFive) || !balance(changes) ? fiveVsFive : changes;
+}
+
 /** A hero's overall class. Bug fixes never change it, and unreviewed lines are reported rather than guessed. */
 export function rollupHero(changes: BalanceChange[]): HeroRollup {
   const count = (test: (change: BalanceChange) => boolean) => changes.filter(test).length;
@@ -47,7 +58,7 @@ export function rollupHero(changes: BalanceChange[]): HeroRollup {
   return { classification, buffs, nerfs, situationalBuffs, situationalNerfs, neutral, qol, fixes, review, sixVsSix, lean };
 }
 
-/** Headline numbers. Counts are unique heroes in standard play, with Stadium and limited modes kept apart. */
+/** Headline numbers. Counts are unique heroes and lines in 5v5, with 6v6, Stadium and limited modes kept apart. */
 export function countPatch(changes: BalanceChange[], otherBugFixes: number): PatchCounts {
   const byHero = (group: CardGroup) => {
     const map = new Map<string, BalanceChange[]>();
@@ -59,8 +70,10 @@ export function countPatch(changes: BalanceChange[], otherBugFixes: number): Pat
   };
 
   const standard = byHero('standard');
-  const classes = [...standard.values()].map((list) => rollupHero(list).classification);
-  const lines = changes.filter((change) => cardGroup(change) === 'standard');
+  const fiveVsFive = [...standard.values()].map((list) => list.filter((change) => change.scope === 'standard')).filter((list) => list.length > 0);
+  const classes = fiveVsFive.map((list) => rollupHero(list).classification);
+  const lines = changes.filter((change) => change.scope === 'standard');
+  const sixVsSix = changes.filter((change) => change.scope === '6v6' && change.direction !== 'bugfix');
   const stadium = changes.filter((change) => change.scope === 'stadium' && change.direction !== 'bugfix');
   const limited = changes.filter((change) => change.scope === 'limited' && change.direction !== 'bugfix');
   const countLines = (direction: BalanceChange['direction']) => lines.filter((change) => change.direction === direction).length;
@@ -82,7 +95,8 @@ export function countPatch(changes: BalanceChange[], otherBugFixes: number): Pat
     neutral,
     qol: countLines('qol'),
     needsReview,
-    sixVsSix: lines.filter((change) => change.scope === '6v6' && change.direction !== 'bugfix').length,
+    sixVsSix: sixVsSix.length,
+    sixVsSixHeroes: new Set(sixVsSix.map((change) => change.heroId)).size,
     gameplayChanges: buffs + nerfs + neutral + needsReview,
     stadiumHeroes,
     stadiumChanges: stadium.length,

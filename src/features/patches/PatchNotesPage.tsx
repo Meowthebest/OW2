@@ -44,7 +44,7 @@ const counted = (heroes: number, lines: number) => `${heroes} ${heroes === 1 ? '
 
 function describeTotals(totals: ResultTotals) {
   const parts = [
-    totals.heroes > 0 ? `${counted(totals.heroes, totals.lines)} in standard play` : null,
+    totals.heroes > 0 ? `${counted(totals.heroes, totals.lines)} in standard play${totals.sixLines > 0 ? `, ${totals.sixLines} of them 6v6` : ''}` : null,
     totals.stadiumLines > 0 ? `${counted(totals.stadiumHeroes, totals.stadiumLines)} in Stadium` : null,
     totals.limitedLines > 0 ? `${counted(totals.limitedHeroes, totals.limitedLines)} in limited-time modes` : null,
   ].filter(Boolean);

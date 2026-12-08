@@ -313,6 +313,8 @@ export interface ReviewedChange {
   situational?: boolean;
   summary?: string;
   kind?: ChangeKind;
+  /** For a heading Blizzard wrote in a way the reader cannot split, such as "Steamroller – Minor -> Major Perk". */
+  ability?: string | null;
   stat?: string;
   unit?: string | null;
   qualifier?: string | null;
@@ -381,6 +383,7 @@ export function normalizePatch(raw: RawPatch, options: NormalizeOptions): Normal
     if (reviewed.situational !== undefined) change.situational = reviewed.situational;
     if (reviewed.summary) change.summary = reviewed.summary;
     if (reviewed.kind) change.kind = reviewed.kind;
+    if (reviewed.ability !== undefined) change.ability = reviewed.ability;
     if (reviewed.stat) change.stat = reviewed.stat;
     if (reviewed.unit !== undefined) change.unit = reviewed.unit;
     if (reviewed.qualifier !== undefined) change.qualifier = reviewed.qualifier;

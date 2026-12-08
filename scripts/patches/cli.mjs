@@ -162,7 +162,7 @@ function buildHeroHistory(core, patches) {
     }
     for (const [key, list] of grouped) {
       const [heroId, group] = key.split('|');
-      const rollup = core.rollupHero(list);
+      const rollup = core.rollupHero(core.resultLines(list));
       (heroes[heroId] ??= []).push({ patch: patch.id, date: patch.date, group, classification: rollup.classification, buffs: rollup.buffs, nerfs: rollup.nerfs, other: rollup.neutral + rollup.qol + rollup.fixes, review: rollup.review });
     }
   }

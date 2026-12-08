@@ -26,6 +26,7 @@
   "qol": 0,
   "needsReview": 0,
   "sixVsSix": 0,
+  "sixVsSixHeroes": 0,
   "gameplayChanges": 0,
   "stadiumHeroes": 0,
   "stadiumChanges": 0,
@@ -46,6 +47,6 @@
   }
  ],
  "firstImportedAt": "2026-11-16T22:01:45.879Z",
- "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
+ "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
  "revisions": []
 }

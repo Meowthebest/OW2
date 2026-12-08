@@ -20,13 +20,14 @@
   "heroesMixed": 4,
   "heroesNeutral": 0,
   "heroesNeedsReview": 30,
-  "buffs": 19,
+  "buffs": 18,
   "nerfs": 22,
   "neutral": 0,
   "qol": 0,
-  "needsReview": 155,
+  "needsReview": 154,
   "sixVsSix": 2,
-  "gameplayChanges": 196,
+  "sixVsSixHeroes": 1,
+  "gameplayChanges": 194,
   "stadiumHeroes": 0,
   "stadiumChanges": 0,
   "limitedHeroes": 0,
@@ -5797,6 +5798,6 @@
   }
  ],
  "firstImportedAt": "2026-11-04T10:05:18.640Z",
- "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
+ "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
  "revisions": []
 }

@@ -16,17 +16,18 @@
  "reviewedAt": null,
  "counts": {
   "heroesBuffed": 9,
-  "heroesNerfed": 7,
+  "heroesNerfed": 6,
   "heroesMixed": 3,
   "heroesNeutral": 0,
   "heroesNeedsReview": 12,
   "buffs": 17,
-  "nerfs": 16,
+  "nerfs": 14,
   "neutral": 0,
   "qol": 0,
   "needsReview": 64,
   "sixVsSix": 2,
-  "gameplayChanges": 97,
+  "sixVsSixHeroes": 2,
+  "gameplayChanges": 95,
   "stadiumHeroes": 16,
   "stadiumChanges": 157,
   "limitedHeroes": 0,
@@ -7121,6 +7122,6 @@
   }
  ],
  "firstImportedAt": "2026-11-04T10:05:18.640Z",
- "lastVerifiedAt": "2026-12-08T19:52:09.288Z",
+ "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
  "revisions": []
 }

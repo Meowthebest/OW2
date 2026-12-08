@@ -1,5 +1,5 @@
 import { ROLES, type Role } from '../../data/heroes';
-import { cardGroup, rollupHero, type HeroRollup } from './core/rollup';
+import { cardGroup, resultLines, rollupHero, type HeroRollup } from './core/rollup';
 import type { BalanceChange, CardGroup, HeroNote, PatchFile, PatchIndex, PatchMeta } from './core/types';
 
 export type BalanceFilter = 'all' | 'buff' | 'nerf' | 'mixed' | 'neutral' | 'bugfix' | 'review';
@@ -204,7 +204,7 @@ export function buildCards(patches: PatchFile[], filters: PatchFilters): HeroCar
       if (heroQuery && !normalize(first.heroName).includes(heroQuery)) continue;
       if (filters.role !== 'all' && first.role !== filters.role) continue;
 
-      const rollup = rollupHero(lines);
+      const rollup = rollupHero(resultLines(lines));
       if (filters.balance === 'buff' && rollup.classification !== 'buff') continue;
       if (filters.balance === 'nerf' && rollup.classification !== 'nerf') continue;
       if (filters.balance === 'mixed' && rollup.classification !== 'mixed') continue;
@@ -283,6 +283,8 @@ export function buildSections(cards: HeroCardModel[], sort: SortKey, multiplePat
 export interface ResultTotals {
   heroes: number;
   lines: number;
+  /** Of the standard lines, how many are 6v6-specific. */
+  sixLines: number;
   stadiumHeroes: number;
   stadiumLines: number;
   limitedHeroes: number;
@@ -296,7 +298,8 @@ export function resultTotals(cards: HeroCardModel[]): ResultTotals {
     return { heroes: new Set(list.map((card) => card.heroId)).size, lines: list.reduce((sum, card) => sum + card.shown.length, 0) };
   };
   const standard = count('standard');
+  const sixLines = cards.filter((card) => card.group === 'standard').reduce((sum, card) => sum + card.shown.filter((change) => change.scope === '6v6').length, 0);
   const stadium = count('stadium');
   const limited = count('limited');
-  return { heroes: standard.heroes, lines: standard.lines, stadiumHeroes: stadium.heroes, stadiumLines: stadium.lines, limitedHeroes: limited.heroes, limitedLines: limited.lines };
+  return { heroes: standard.heroes, lines: standard.lines, sixLines, stadiumHeroes: stadium.heroes, stadiumLines: stadium.lines, limitedHeroes: limited.heroes, limitedLines: limited.lines };
 }

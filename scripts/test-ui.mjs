@@ -993,7 +993,8 @@ await test('the patch page shows the latest patch with unique hero counts and so
     assert.ok(tiles[1].includes('7') && /Heroes nerfed/.test(tiles[1]));
     assert.ok(tiles[2].includes('3') && /Mixed/.test(tiles[2]));
     assert.ok(tiles[3].includes('1') && /Neutral/.test(tiles[3]));
-    assert.ok(tiles[4].includes('42') && /19 buff lines, 22 nerf lines/.test(tiles[4]));
+    assert.ok(tiles[4].includes('41') && /18 buff lines, 22 nerf lines/.test(tiles[4]));
+    assert.match(app.document.querySelector('.patch-hero__extras').textContent, /6v6 is counted separately: 1 hero, 1 line/);
     assert.match(app.document.querySelector('.patch-hero__extras').textContent, /Stadium is counted separately: 5 heroes, 7 lines/);
     assert.match(app.document.querySelector('.patch-hero__meta').textContent, /Season 5/);
   }

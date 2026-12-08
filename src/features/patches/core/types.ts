@@ -83,19 +83,21 @@ export interface PatchRevision {
 }
 
 export interface PatchCounts {
-  /** Unique heroes in standard play, including 6v6-specific lines. Stadium and limited modes are separate. */
+  /** Unique heroes with 5v5 changes, judged on those. 6v6, Stadium and limited modes are counted apart. */
   heroesBuffed: number;
   heroesNerfed: number;
   heroesMixed: number;
   heroesNeutral: number;
   heroesNeedsReview: number;
-  /** Individual lines in standard play. */
+  /** Individual 5v5 lines. */
   buffs: number;
   nerfs: number;
   neutral: number;
   qol: number;
   needsReview: number;
+  /** 6v6-specific lines and the heroes they touch. */
   sixVsSix: number;
+  sixVsSixHeroes: number;
   gameplayChanges: number;
   stadiumHeroes: number;
   stadiumChanges: number;

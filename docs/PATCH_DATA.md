@@ -67,7 +67,7 @@ A hero's overall result in a patch and format is then:
 - **Neutral** if it only has neutral or quality-of-life lines
 - **Needs Review** if nothing else could be classified
 
-Bug fixes never change a result. Headline hero counts are unique heroes in standard play, and Stadium and limited-time modes are counted separately. 6v6 lines sit on the standard card, tagged and counted apart.
+Bug fixes never change a result. Headline hero and line counts are 5v5. 6v6 lines sit on the standard card, tagged, and are counted apart, as are Stadium and limited-time modes. A hero's result comes from their 5v5 lines, so a separate 6v6 rebalance cannot turn a 5v5 buff into a mixed result; 6v6 decides it only for a hero with no 5v5 changes. A patch can list its 6v6 changes in a section of their own, under a "6v6 Hero Updates" heading, and every line in it is 6v6.
 
 Buff and nerf describe the direction of a change. They are not a claim about how strong a hero is, and anything interpretive on the page is labeled Analysis.
 

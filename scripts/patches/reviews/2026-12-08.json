@@ -316,6 +316,39 @@
     "2026-12-08/stadium/freja/lille-f-lde/0": {
       "sourceHash": "9ec0bf9fd87d8276",
       "direction": "nerf"
+    },
+    "2026-12-08/standard/dmon/portable-fusion-repeater/2": {
+      "sourceHash": "25cea2b19da82dd3",
+      "direction": "buff"
+    },
+    "2026-12-08/6v6/dmon/portable-fusion-repeater/2": {
+      "sourceHash": "25cea2b19da82dd3",
+      "direction": "buff"
+    },
+    "2026-12-08/standard/doctrine/transfusion/0": {
+      "sourceHash": "39f9cfee53cacb73",
+      "direction": "buff",
+      "categories": [
+        "cooldown"
+      ]
+    },
+    "2026-12-08/standard/wrecking-ball/base/0": {
+      "sourceHash": "20c12a627001562c",
+      "direction": "buff",
+      "ability": "Steamroller",
+      "stat": "Roll impact bonus damage to Tanks",
+      "note": "Now a major perk",
+      "series": "standard/wrecking-ball/steamroller/roll-impact-bonus-damage-to-tanks",
+      "kind": "perk-major"
+    },
+    "2026-12-08/6v6/wrecking-ball/base/0": {
+      "sourceHash": "0782ca39cacc043b",
+      "direction": "nerf",
+      "ability": "Steamroller",
+      "stat": "Roll impact bonus damage to Tanks",
+      "note": "Now a major perk",
+      "series": "6v6/wrecking-ball/steamroller/roll-impact-bonus-damage-to-tanks",
+      "kind": "perk-major"
     }
   },
   "other": {}

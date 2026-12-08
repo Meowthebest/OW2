@@ -8,7 +8,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 2,
+    "nerfs": 1,
     "other": 0,
     "review": 2
    },
@@ -126,9 +126,9 @@
     "patch": "2026-12-08",
     "date": "2026-12-08",
     "group": "standard",
-    "classification": "mixed",
-    "buffs": 1,
-    "nerfs": 5,
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    },
@@ -240,7 +240,7 @@
     "group": "standard",
     "classification": "mixed",
     "buffs": 1,
-    "nerfs": 9,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -444,7 +444,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 4,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -515,10 +515,10 @@
     "date": "2026-10-06",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 6,
+    "buffs": 5,
     "nerfs": 5,
     "other": 1,
-    "review": 25
+    "review": 24
    },
    {
     "patch": "2026-10-13",
@@ -536,7 +536,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 13,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -576,9 +576,9 @@
     "patch": "2026-04-14",
     "date": "2026-04-14",
     "group": "standard",
-    "classification": "nerf",
+    "classification": "needs-review",
     "buffs": 0,
-    "nerfs": 1,
+    "nerfs": 0,
     "other": 0,
     "review": 1
    },
@@ -628,7 +628,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 4,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -672,7 +672,7 @@
     "buffs": 0,
     "nerfs": 0,
     "other": 0,
-    "review": 2
+    "review": 1
    },
    {
     "patch": "2026-04-14",
@@ -750,7 +750,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 10,
+    "nerfs": 3,
     "other": 0,
     "review": 0
    },
@@ -851,8 +851,8 @@
     "date": "2026-12-08",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 6,
-    "nerfs": 3,
+    "buffs": 4,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -964,7 +964,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -1086,7 +1086,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 10,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -1188,7 +1188,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 4,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -1299,8 +1299,8 @@
     "date": "2026-12-08",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 2,
-    "nerfs": 5,
+    "buffs": 1,
+    "nerfs": 1,
     "other": 1,
     "review": 0
    }
@@ -1392,7 +1392,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 4,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -1534,7 +1534,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 8,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    },
@@ -1820,7 +1820,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 8,
+    "nerfs": 3,
     "other": 0,
     "review": 0
    }
@@ -1891,8 +1891,8 @@
     "date": "2026-12-08",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 2,
-    "nerfs": 3,
+    "buffs": 1,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -1982,9 +1982,9 @@
     "patch": "2026-12-08",
     "date": "2026-12-08",
     "group": "standard",
-    "classification": "mixed",
-    "buffs": 2,
-    "nerfs": 6,
+    "classification": "buff",
+    "buffs": 1,
+    "nerfs": 0,
     "other": 0,
     "review": 0
    }
@@ -2076,7 +2076,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -2646,7 +2646,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -2778,7 +2778,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -2870,7 +2870,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 8,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -3002,7 +3002,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -3094,7 +3094,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 9,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -3256,7 +3256,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -3508,9 +3508,9 @@
     "patch": "2026-12-08",
     "date": "2026-12-08",
     "group": "standard",
-    "classification": "mixed",
-    "buffs": 1,
-    "nerfs": 6,
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
     "other": 1,
     "review": 0
    }
@@ -3714,7 +3714,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    },
@@ -3754,9 +3754,9 @@
     "patch": "2026-04-14",
     "date": "2026-04-14",
     "group": "standard",
-    "classification": "nerf",
+    "classification": "needs-review",
     "buffs": 0,
-    "nerfs": 1,
+    "nerfs": 0,
     "other": 0,
     "review": 3
    },
@@ -4060,7 +4060,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 8,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -4252,7 +4252,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -4304,7 +4304,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 5,
+    "nerfs": 3,
     "other": 0,
     "review": 2
    },
@@ -4394,7 +4394,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -4504,10 +4504,10 @@
     "patch": "2026-12-08",
     "date": "2026-12-08",
     "group": "standard",
-    "classification": "mixed",
-    "buffs": 1,
-    "nerfs": 8,
-    "other": 1,
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
     "review": 0
    }
   ],
@@ -4719,7 +4719,7 @@
     "date": "2026-07-14",
     "group": "standard",
     "classification": "buff",
-    "buffs": 2,
+    "buffs": 1,
     "nerfs": 0,
     "other": 0,
     "review": 0
@@ -4759,7 +4759,7 @@
     "date": "2026-11-03",
     "group": "standard",
     "classification": "buff",
-    "buffs": 3,
+    "buffs": 2,
     "nerfs": 0,
     "other": 1,
     "review": 0
@@ -4842,7 +4842,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -5016,7 +5016,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -5130,7 +5130,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 10,
+    "nerfs": 3,
     "other": 0,
     "review": 0
    }
@@ -5272,7 +5272,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -5384,7 +5384,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 8,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -5406,7 +5406,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 2,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    },
@@ -5506,7 +5506,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -5588,7 +5588,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 7,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -5659,8 +5659,8 @@
     "date": "2026-12-08",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 2,
-    "nerfs": 9,
+    "buffs": 1,
+    "nerfs": 2,
     "other": 0,
     "review": 0
    }
@@ -5692,7 +5692,7 @@
     "group": "standard",
     "classification": "mixed",
     "buffs": 2,
-    "nerfs": 4,
+    "nerfs": 3,
     "other": 1,
     "review": 2
    },
@@ -5702,7 +5702,7 @@
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
-    "nerfs": 6,
+    "nerfs": 5,
     "other": 0,
     "review": 0
    },
@@ -5730,9 +5730,9 @@
     "patch": "2026-12-08",
     "date": "2026-12-08",
     "group": "standard",
-    "classification": "mixed",
-    "buffs": 5,
-    "nerfs": 8,
+    "classification": "buff",
+    "buffs": 4,
+    "nerfs": 0,
     "other": 0,
     "review": 0
    }
@@ -5773,8 +5773,8 @@
     "date": "2026-12-08",
     "group": "standard",
     "classification": "mixed",
-    "buffs": 4,
-    "nerfs": 18,
+    "buffs": 3,
+    "nerfs": 6,
     "other": 0,
     "review": 0
    }

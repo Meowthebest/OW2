@@ -6,7 +6,7 @@ import { HeroPortrait } from '../../../components/media';
 import { HERO_BY_ID, ROLE_LABEL } from '../../../data/heroes';
 import { heroArtSmall } from '../../../lib/assets';
 import { cn, formatDateTime } from '../../../lib/format';
-import { cardGroup, rollupHero } from '../core/rollup';
+import { cardGroup, resultLines, rollupHero } from '../core/rollup';
 import type { BalanceChange, CardGroup, HeroPatchTally, PatchFile, PatchIndex } from '../core/types';
 import { loadHeroHistory, loadPatches, useAsync } from '../data';
 import type { DrawerTarget } from '../filters';
@@ -37,7 +37,7 @@ function HeroBanner({ heroId, name, role }: { heroId: string; name: string; role
 }
 
 function GroupDetail({ group, lines, patch }: { group: CardGroup; lines: BalanceChange[]; patch: PatchFile }) {
-  const rollup = rollupHero(lines);
+  const rollup = rollupHero(resultLines(lines));
   const note = patch.notes.find((item) => item.heroId === lines[0].heroId && item.group === group);
   const lean = leanText(rollup);
   const abilities = new Map<string, BalanceChange[]>();

@@ -67,9 +67,9 @@ export function PatchHeader({ patch, index, isLatest, balance, onPickBalance, ne
       </div>
 
       <p className="patch-hero__extras">
-        Hero counts are unique heroes in standard play. Change counts are individual lines.
-        {' '}<b>{counts.qol}</b> quality-of-life {counts.qol === 1 ? 'line' : 'lines'}, <b>{counts.bugFixes}</b> bug {counts.bugFixes === 1 ? 'fix' : 'fixes'}
-        {counts.sixVsSix > 0 && <>, <b>{counts.sixVsSix}</b> 6v6-only {counts.sixVsSix === 1 ? 'line' : 'lines'}</>}.
+        Hero counts are unique heroes changed in 5v5, judged on their 5v5 lines. Change counts are individual lines.
+        {' '}<b>{counts.qol}</b> quality-of-life {counts.qol === 1 ? 'line' : 'lines'}, <b>{counts.bugFixes}</b> bug {counts.bugFixes === 1 ? 'fix' : 'fixes'}.
+        {counts.sixVsSix > 0 && <> 6v6 is counted separately: <b>{counts.sixVsSixHeroes}</b> {counts.sixVsSixHeroes === 1 ? 'hero' : 'heroes'}, <b>{counts.sixVsSix}</b> {counts.sixVsSix === 1 ? 'line' : 'lines'}, tagged 6v6 on the hero cards.</>}
         {counts.stadiumChanges > 0 && <> Stadium is counted separately: <b>{counts.stadiumHeroes}</b> {counts.stadiumHeroes === 1 ? 'hero' : 'heroes'}, <b>{counts.stadiumChanges}</b> {counts.stadiumChanges === 1 ? 'line' : 'lines'}.</>}
         {counts.limitedChanges > 0 && <> Limited-time modes are also separate: <b>{counts.limitedHeroes}</b> {counts.limitedHeroes === 1 ? 'hero' : 'heroes'}, <b>{counts.limitedChanges}</b> {counts.limitedChanges === 1 ? 'line' : 'lines'}.</>}
       </p>

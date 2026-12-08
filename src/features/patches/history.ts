@@ -1,5 +1,5 @@
 import type { Role } from '../../data/heroes';
-import { cardGroup, rollupHero, type HeroRollup } from './core/rollup';
+import { cardGroup, resultLines, rollupHero, type HeroRollup } from './core/rollup';
 import type { BalanceChange, CardGroup, HeroClass, HeroHistoryIndex, PatchFile, PatchMeta, Scope } from './core/types';
 
 export interface SeriesPoint {
@@ -122,8 +122,8 @@ export function comparePatches(a: PatchFile, b: PatchFile, group: CardGroup): Pa
       heroId,
       heroName: sample[0].heroName,
       role: sample[0].role,
-      a: linesA ? { rollup: rollupHero(linesA), lines: linesA } : null,
-      b: linesB ? { rollup: rollupHero(linesB), lines: linesB } : null,
+      a: linesA ? { rollup: rollupHero(resultLines(linesA)), lines: linesA } : null,
+      b: linesB ? { rollup: rollupHero(resultLines(linesB)), lines: linesB } : null,
       shared,
     });
   }
