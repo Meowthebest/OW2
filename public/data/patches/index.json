@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/",
- "lastCheckedAt": "2026-12-08T20:04:20.419Z",
- "lastChangedAt": "2026-12-08T19:42:21.335Z",
+ "lastCheckedAt": "2026-12-09T00:17:12.223Z",
+ "lastChangedAt": "2026-12-09T00:17:12.223Z",
  "seasons": [
   {
    "year": 2026,
@@ -49,7 +49,7 @@
    },
    "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-08",
    "forumUrl": null,
-   "contentHash": "f5ceed5ac86cc637",
+   "contentHash": "6f879a4ce9be7e32",
    "reviewedAt": "2026-12-08",
    "counts": {
     "heroesBuffed": 2,
@@ -72,7 +72,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-12-08T19:36:02.489Z",
-   "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+   "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
    "revisions": [
     {
      "detectedAt": "2026-12-08T19:42:21.335Z",
@@ -80,6 +80,13 @@
      "added": 291,
      "removed": 291,
      "changed": 0
+    },
+    {
+     "detectedAt": "2026-12-09T00:17:12.223Z",
+     "previousHash": "f5ceed5ac86cc637",
+     "added": 0,
+     "removed": 0,
+     "changed": 2
     }
    ]
   },
@@ -119,7 +126,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-12-04T00:17:14.440Z",
-   "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+   "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
    "revisions": []
   },
   {
@@ -158,7 +165,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-16T22:01:45.879Z",
-   "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+   "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
    "revisions": []
   },
   {
@@ -197,7 +204,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-06T00:17:13.799Z",
-   "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+   "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
    "revisions": []
   },
   {
@@ -236,7 +243,7 @@
     "bugFixes": 12
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+   "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
    "revisions": []
   },
   {

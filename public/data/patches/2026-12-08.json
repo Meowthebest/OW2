@@ -12,7 +12,7 @@
  },
  "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-08",
  "forumUrl": null,
- "contentHash": "f5ceed5ac86cc637",
+ "contentHash": "6f879a4ce9be7e32",
  "reviewedAt": "2026-12-08",
  "counts": {
   "heroesBuffed": 2,
@@ -5172,18 +5172,18 @@
    "categories": [
     "health"
    ],
-   "previous": 225,
+   "previous": 250,
    "next": 200,
    "changeBy": null,
    "unit": null,
    "qualifier": null,
    "note": null,
-   "percentChange": -11.1,
+   "percentChange": -20,
    "direction": "nerf",
    "situational": false,
    "classifiedBy": "rule",
    "summary": null,
-   "sourceHash": "54c11ac66ab78541"
+   "sourceHash": "ab479f1dd066c31d"
   },
   {
    "id": "2026-12-08/6v6/bastion/lindholm-explosives/0",
@@ -9454,18 +9454,18 @@
    "categories": [
     "health"
    ],
-   "previous": 250,
+   "previous": 225,
    "next": 200,
    "changeBy": null,
    "unit": null,
    "qualifier": null,
    "note": null,
-   "percentChange": -20,
+   "percentChange": -11.1,
    "direction": "nerf",
    "situational": false,
    "classifiedBy": "rule",
    "summary": null,
-   "sourceHash": "ab479f1dd066c31d"
+   "sourceHash": "54c11ac66ab78541"
   },
   {
    "id": "2026-12-08/6v6/moira/biotic-orb/0",
@@ -10582,7 +10582,7 @@
   }
  ],
  "firstImportedAt": "2026-12-08T19:36:02.489Z",
- "lastVerifiedAt": "2026-12-08T20:04:20.419Z",
+ "lastVerifiedAt": "2026-12-09T00:17:12.223Z",
  "revisions": [
   {
    "detectedAt": "2026-12-08T19:42:21.335Z",
@@ -10590,6 +10590,13 @@
    "added": 291,
    "removed": 291,
    "changed": 0
+  },
+  {
+   "detectedAt": "2026-12-09T00:17:12.223Z",
+   "previousHash": "f5ceed5ac86cc637",
+   "added": 0,
+   "removed": 0,
+   "changed": 2
   }
  ]
 }
