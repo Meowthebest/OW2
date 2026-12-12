@@ -9,9 +9,9 @@
   "at": "2026-12-12T11:30:29.000Z"
  },
  "lastAttempt": {
-  "at": "2026-12-12T11:30:28.000Z",
-  "ok": true,
-  "error": null
+  "at": "2026-12-12T11:35:27.000Z",
+  "ok": false,
+  "error": "Steam reported 0 players, which is not believable"
  },
  "stats": {
   "peak24h": {
