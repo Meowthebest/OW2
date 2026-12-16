@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/",
- "lastCheckedAt": "2026-12-15T00:17:12.238Z",
+ "lastCheckedAt": "2026-12-16T00:17:21.885Z",
  "lastChangedAt": "2026-12-12T00:17:18.839Z",
  "seasons": [
   {
@@ -72,7 +72,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-12-12T00:17:18.839Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": []
   },
   {
@@ -111,7 +111,7 @@
     "bugFixes": 4
    },
    "firstImportedAt": "2026-12-08T19:36:02.489Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": [
     {
      "detectedAt": "2026-12-08T19:42:21.335Z",
@@ -165,7 +165,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-12-04T00:17:14.440Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": []
   },
   {
@@ -204,7 +204,7 @@
     "bugFixes": 0
    },
    "firstImportedAt": "2026-11-16T22:01:45.879Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": []
   },
   {
@@ -243,7 +243,7 @@
     "bugFixes": 3
    },
    "firstImportedAt": "2026-11-06T00:17:13.799Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": []
   },
   {
@@ -282,7 +282,7 @@
     "bugFixes": 12
    },
    "firstImportedAt": "2026-11-04T10:05:18.640Z",
-   "lastVerifiedAt": "2026-12-15T00:17:12.238Z",
+   "lastVerifiedAt": "2026-12-16T00:17:21.885Z",
    "revisions": []
   },
   {
