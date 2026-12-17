@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "id": "2026-12-17",
+ "title": "Overwatch Retail Patch Notes – December 17, 2026",
+ "date": "2026-12-17",
+ "type": "update",
+ "season": {
+  "id": "2026-s6",
+  "label": "Season 6",
+  "year": 2026,
+  "number": 6
+ },
+ "sourceUrl": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/#patch-2026-12-17",
+ "forumUrl": null,
+ "contentHash": "5119fe128d231286",
+ "reviewedAt": null,
+ "counts": {
+  "heroesBuffed": 0,
+  "heroesNerfed": 0,
+  "heroesMixed": 0,
+  "heroesNeutral": 0,
+  "heroesNeedsReview": 0,
+  "buffs": 0,
+  "nerfs": 0,
+  "neutral": 0,
+  "qol": 0,
+  "needsReview": 0,
+  "sixVsSix": 0,
+  "sixVsSixHeroes": 0,
+  "gameplayChanges": 0,
+  "stadiumHeroes": 0,
+  "stadiumChanges": 0,
+  "limitedHeroes": 0,
+  "limitedChanges": 0,
+  "bugFixes": 9
+ },
+ "notes": [],
+ "changes": [],
+ "other": [
+  {
+   "id": "2026-12-17/event/happy-holidays",
+   "section": "event",
+   "group": null,
+   "title": "Happy Holidays",
+   "summary": null,
+   "sourceHash": null
+  },
+  {
+   "id": "2026-12-17/bugfix/general/0",
+   "section": "bugfix",
+   "group": "General",
+   "title": null,
+   "summary": null,
+   "sourceHash": "6af16effdab245f9"
+  },
+  {
+   "id": "2026-12-17/bugfix/general/1",
+   "section": "bugfix",
+   "group": "General",
+   "title": null,
+   "summary": null,
+   "sourceHash": "5eba65326e093146"
+  },
+  {
+   "id": "2026-12-17/bugfix/general/2",
+   "section": "bugfix",
+   "group": "General",
+   "title": null,
+   "summary": null,
+   "sourceHash": "174ee5be27b49bb1"
+  },
+  {
+   "id": "2026-12-17/bugfix/general/3",
+   "section": "bugfix",
+   "group": "General",
+   "title": null,
+   "summary": null,
+   "sourceHash": "25153941035b774c"
+  },
+  {
+   "id": "2026-12-17/bugfix/maps/0",
+   "section": "bugfix",
+   "group": "Maps",
+   "title": null,
+   "summary": null,
+   "sourceHash": "2ea653b2a86a5e72"
+  },
+  {
+   "id": "2026-12-17/bugfix/heroes/0",
+   "section": "bugfix",
+   "group": "Heroes",
+   "title": null,
+   "summary": null,
+   "sourceHash": "e8cfac7760253367"
+  },
+  {
+   "id": "2026-12-17/bugfix/heroes/1",
+   "section": "bugfix",
+   "group": "Heroes",
+   "title": null,
+   "summary": null,
+   "sourceHash": "88830e51301f0e20"
+  },
+  {
+   "id": "2026-12-17/bugfix/heroes/2",
+   "section": "bugfix",
+   "group": "Heroes",
+   "title": null,
+   "summary": null,
+   "sourceHash": "faece727561acdba"
+  },
+  {
+   "id": "2026-12-17/bugfix/heroes/3",
+   "section": "bugfix",
+   "group": "Heroes",
+   "title": null,
+   "summary": null,
+   "sourceHash": "2d325064c0de8870"
+  },
+  {
+   "id": "2026-12-17/event/upcoming-6v6-balance-patch",
+   "section": "event",
+   "group": null,
+   "title": "Upcoming 6v6 Balance Patch",
+   "summary": null,
+   "sourceHash": null
+  }
+ ],
+ "firstImportedAt": "2026-12-17T22:04:35.425Z",
+ "lastVerifiedAt": "2026-12-17T22:04:35.425Z",
+ "revisions": []
+}
