@@ -355,6 +355,16 @@
     "nerfs": 4,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "needs-review",
+    "buffs": 0,
+    "nerfs": 0,
+    "other": 0,
+    "review": 1
    }
   ],
   "reinhardt": [
@@ -461,6 +471,16 @@
    {
     "patch": "2026-12-18",
     "date": "2026-12-18",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
@@ -885,6 +905,16 @@
     "nerfs": 1,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "mixed",
+    "buffs": 1,
+    "nerfs": 2,
+    "other": 0,
+    "review": 0
    }
   ],
   "zarya": [
@@ -1127,6 +1157,16 @@
     "classification": "buff",
     "buffs": 2,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -2743,6 +2783,16 @@
    {
     "patch": "2026-12-08",
     "date": "2026-12-08",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
     "group": "standard",
     "classification": "nerf",
     "buffs": 0,
@@ -5179,6 +5229,16 @@
     "nerfs": 1,
     "other": 0,
     "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
+    "other": 0,
+    "review": 0
    }
   ],
   "symmetra": [
@@ -5291,6 +5351,16 @@
     "classification": "nerf",
     "buffs": 0,
     "nerfs": 3,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
@@ -5913,6 +5983,16 @@
     "classification": "buff",
     "buffs": 4,
     "nerfs": 0,
+    "other": 0,
+    "review": 0
+   },
+   {
+    "patch": "2026-12-23",
+    "date": "2026-12-23",
+    "group": "standard",
+    "classification": "nerf",
+    "buffs": 0,
+    "nerfs": 1,
     "other": 0,
     "review": 0
    }
