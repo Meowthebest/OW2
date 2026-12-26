@@ -3,13 +3,13 @@
  "appId": 2357570,
  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2357570",
  "trackingSince": "2026-11-04T17:30:47.000Z",
- "readings": 14837,
+ "readings": 14838,
  "current": {
-  "players": 35162,
-  "at": "2026-12-26T12:15:44.000Z"
+  "players": 34486,
+  "at": "2026-12-26T12:20:26.000Z"
  },
  "lastAttempt": {
-  "at": "2026-12-26T12:15:43.000Z",
+  "at": "2026-12-26T12:20:25.000Z",
   "ok": true,
   "error": null
  },
@@ -20,11 +20,11 @@
    "coveredHours": 24
   },
   "change24h": {
-   "percent": 19.1,
-   "players": 5635,
+   "percent": 14.7,
+   "players": 4412,
    "comparedTo": {
-    "players": 29527,
-    "at": "2026-12-25T12:15:44.000Z"
+    "players": 30074,
+    "at": "2026-12-25T12:20:28.000Z"
    }
   },
   "average30d": {
@@ -115,12 +115,12 @@
    48263
   ],
   [
-   1798234827,
-   48464
+   1798235144,
+   48521
   ],
   [
    1798236926,
-   48729
+   48717
   ],
   [
    1798238728,
@@ -231,8 +231,8 @@
    30072
   ],
   [
-   1798287344,
-   33001
+   1798287626,
+   33213
   ]
  ]
 }
